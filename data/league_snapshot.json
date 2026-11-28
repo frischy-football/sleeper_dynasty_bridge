@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-28T12:55:02.578520+00:00",
+  "generated_at_utc": "2026-11-28T20:53:24.120706+00:00",
   "league_id": "1328462469961613312",
   "sleeper_username": "mfrisch15",
   "my_user_id": "1265708049574670336",
@@ -810,7 +810,7 @@
           "search_rank": 34,
           "years_exp": 6,
           "is_starter": false,
-          "is_reserve": false,
+          "is_reserve": true,
           "is_taxi": false
         },
         {
@@ -849,7 +849,7 @@
           "search_rank": 17,
           "years_exp": 4,
           "is_starter": false,
-          "is_reserve": true,
+          "is_reserve": false,
           "is_taxi": false
         },
         {
@@ -1743,7 +1743,7 @@
           "position": "WR",
           "team": "CAR",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 38,
           "years_exp": 1,
           "is_starter": true,
@@ -8453,7 +8453,7 @@
       "injury_status": null,
       "search_rank": 237,
       "years_exp": 6,
-      "depth_chart_position": "QB"
+      "depth_chart_position": null
     },
     {
       "player_id": "11633",
@@ -8736,7 +8736,7 @@
       "position": "TE",
       "team": "CAR",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 355,
       "years_exp": 11,
       "depth_chart_position": "TE"
@@ -9743,7 +9743,7 @@
         "injury_status": null,
         "search_rank": 237,
         "years_exp": 6,
-        "depth_chart_position": "QB"
+        "depth_chart_position": null
       },
       {
         "player_id": "12688",
@@ -10879,7 +10879,7 @@
         "position": "TE",
         "team": "CAR",
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "search_rank": 355,
         "years_exp": 11,
         "depth_chart_position": "TE"
