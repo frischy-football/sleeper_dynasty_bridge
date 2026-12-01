@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-30T11:29:12.743878+00:00",
+  "generated_at_utc": "2026-12-01T01:51:58.270492+00:00",
   "league_id": "1328462469961613312",
   "sleeper_username": "mfrisch15",
   "my_user_id": "1265708049574670336",
@@ -81,6 +81,11 @@
     "avatar": null,
     "company_id": null,
     "league_id": "1328462469961613312",
+    "last_message_id": "1433306121686257664",
+    "sport": "nfl",
+    "season_type": "regular",
+    "season": "2026",
+    "shard": 176,
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 4.0,
@@ -126,22 +131,18 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 1.0
     },
-    "season": "2026",
-    "season_type": "regular",
-    "shard": 176,
-    "sport": "nfl",
-    "last_message_id": "1432888303006265344",
-    "last_author_avatar": null,
-    "last_author_display_name": "sys",
-    "last_author_id": "166666666666666666",
-    "last_author_is_bot": true,
+    "last_author_avatar": "82d11b695920028373e7816e8bf4f8e5",
+    "last_author_display_name": "zeusygoosy",
+    "last_author_id": "890612043944792064",
+    "last_author_is_bot": false,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1795989702516,
-    "last_pinned_message_id": "1432187624918888457",
-    "last_read_id": null,
+    "last_message_time": 1796089318252,
+    "last_pinned_message_id": "1433301281782390784",
     "draft_id": "1328462469970038784",
+    "last_read_id": null,
     "previous_league_id": "1264762908156379136",
+    "group_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -166,7 +167,6 @@
       "BN"
     ],
     "bracket_id": null,
-    "group_id": null,
     "bracket_overrides_id": null,
     "loser_bracket_id": null,
     "loser_bracket_overrides_id": null,
@@ -1187,19 +1187,6 @@
           "is_taxi": false
         },
         {
-          "player_id": "8122",
-          "name": "Zonovan Knight",
-          "position": "RB",
-          "team": "ARI",
-          "status": "Active",
-          "injury_status": "Out",
-          "search_rank": 669,
-          "years_exp": 4,
-          "is_starter": false,
-          "is_reserve": false,
-          "is_taxi": false
-        },
-        {
           "player_id": "8130",
           "name": "Trey McBride",
           "position": "TE",
@@ -1862,19 +1849,6 @@
           "status": "Active",
           "injury_status": null,
           "search_rank": 98,
-          "years_exp": 8,
-          "is_starter": false,
-          "is_reserve": false,
-          "is_taxi": false
-        },
-        {
-          "player_id": "5022",
-          "name": "Dallas Goedert",
-          "position": "TE",
-          "team": "PHI",
-          "status": "Active",
-          "injury_status": "Out",
-          "search_rank": 94,
           "years_exp": 8,
           "is_starter": false,
           "is_reserve": false,
@@ -3673,7 +3647,7 @@
           "position": "RB",
           "team": "LAR",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 13,
           "years_exp": 4,
           "is_starter": false,
@@ -3849,7 +3823,7 @@
       }
     },
     {
-      "points": 100.24,
+      "points": 109.24,
       "players": [
         "10219",
         "10229",
@@ -3904,7 +3878,7 @@
         4.0,
         5.9,
         12.0,
-        0.0
+        9.0
       ],
       "players_points": {
         "10219": 21.8,
@@ -3913,7 +3887,7 @@
         "11565": 13.62,
         "11604": 0.0,
         "1166": 10.24,
-        "12514": 0.0,
+        "12514": 2.9,
         "12519": 7.5,
         "12534": 15.9,
         "12718": 10.9,
@@ -3933,7 +3907,7 @@
         "8408": 13.5,
         "9754": 3.2,
         "GB": 3.0,
-        "TB": 0.0
+        "TB": 9.0
       }
     },
     {
@@ -4113,7 +4087,7 @@
       }
     },
     {
-      "points": 184.54,
+      "points": 189.74,
       "players": [
         "11584",
         "11624",
@@ -4163,20 +4137,20 @@
         48.2,
         33.3,
         13.6,
-        0.0,
+        4.9,
         16.8,
         11.1,
-        0.0,
+        0.3,
         15.0,
         20.0
       ],
       "players_points": {
-        "11584": 0.0,
+        "11584": 0.3,
         "11624": 0.0,
         "11786": 15.0,
         "12469": 6.1,
         "12522": 24.42,
-        "12526": 0.0,
+        "12526": 4.9,
         "12536": 0.0,
         "13278": 0.0,
         "13298": 11.3,
@@ -4193,7 +4167,7 @@
         "8205": 0.0,
         "8676": 0.0,
         "9221": 48.2,
-        "9228": 0.0,
+        "9228": 2.52,
         "9501": 4.0,
         "9758": 24.54,
         "LAR": 12.0,
@@ -4354,7 +4328,7 @@
         "3321": 0.0,
         "4035": 2.3,
         "421": 4.6,
-        "4892": 0.0,
+        "4892": 2.36,
         "5119": 11.0,
         "5844": 18.3,
         "5850": 0.0,
@@ -4440,10 +4414,10 @@
         "12533": 15.7,
         "13286": 4.4,
         "13413": 2.9,
-        "4037": 0.0,
+        "4037": 1.6,
         "4046": 7.16,
         "7564": 2.5,
-        "7567": 0.0,
+        "7567": 1.8,
         "8110": 0.0,
         "8132": 16.6,
         "8155": 2.3,
@@ -4541,7 +4515,7 @@
       }
     },
     {
-      "points": 104.44,
+      "points": 108.74,
       "players": [
         "11435",
         "11539",
@@ -4585,7 +4559,7 @@
       "starters_points": [
         5.54,
         16.5,
-        0.0,
+        4.3,
         26.7,
         11.4,
         11.7,
@@ -4607,7 +4581,7 @@
         "4984": 5.54,
         "6804": 10.62,
         "6806": 0.0,
-        "7594": 0.0,
+        "7594": 4.3,
         "8121": 0.0,
         "8137": 11.7,
         "8146": 11.4,
@@ -7624,6 +7598,52 @@
         "status": "complete",
         "type": "free_agent",
         "metadata": null,
+        "created": 1796084982205,
+        "settings": null,
+        "leg": 12,
+        "draft_picks": [],
+        "creator": "1126265615670505472",
+        "transaction_id": "1433287934991151104",
+        "adds": null,
+        "drops": {
+          "5022": 5
+        },
+        "consenter_ids": [
+          5
+        ],
+        "roster_ids": [
+          5
+        ],
+        "status_updated": 1796084982205,
+        "waiver_budget": []
+      },
+      {
+        "status": "complete",
+        "type": "free_agent",
+        "metadata": null,
+        "created": 1796055472652,
+        "settings": null,
+        "leg": 12,
+        "draft_picks": [],
+        "creator": "1264778915197505536",
+        "transaction_id": "1433164162954952704",
+        "adds": null,
+        "drops": {
+          "8122": 3
+        },
+        "consenter_ids": [
+          3
+        ],
+        "roster_ids": [
+          3
+        ],
+        "status_updated": 1796055472652,
+        "waiver_budget": []
+      },
+      {
+        "status": "complete",
+        "type": "free_agent",
+        "metadata": null,
         "created": 1795816571393,
         "settings": null,
         "leg": 12,
@@ -7631,12 +7651,12 @@
         "creator": "1265444209784008704",
         "transaction_id": "1432162138448723968",
         "adds": null,
-        "consenter_ids": [
-          7
-        ],
         "drops": {
           "5012": 7
         },
+        "consenter_ids": [
+          7
+        ],
         "roster_ids": [
           7
         ],
@@ -7656,10 +7676,10 @@
         "adds": {
           "9501": 5
         },
+        "drops": null,
         "consenter_ids": [
           5
         ],
-        "drops": null,
         "roster_ids": [
           5
         ],
@@ -7679,10 +7699,10 @@
         "adds": {
           "13307": 5
         },
+        "drops": null,
         "consenter_ids": [
           5
         ],
-        "drops": null,
         "roster_ids": [
           5
         ],
@@ -7702,12 +7722,12 @@
         "adds": {
           "5119": 7
         },
-        "consenter_ids": [
-          7
-        ],
         "drops": {
           "1945": 7
         },
+        "consenter_ids": [
+          7
+        ],
         "roster_ids": [
           7
         ],
@@ -7727,12 +7747,12 @@
         "adds": {
           "NYG": 9
         },
-        "consenter_ids": [
-          9
-        ],
         "drops": {
           "CIN": 9
         },
+        "consenter_ids": [
+          9
+        ],
         "roster_ids": [
           9
         ],
@@ -7750,12 +7770,12 @@
         "creator": "1126265615670505472",
         "transaction_id": "1431367660213407744",
         "adds": null,
-        "consenter_ids": [
-          5
-        ],
         "drops": {
           "13545": 5
         },
+        "consenter_ids": [
+          5
+        ],
         "roster_ids": [
           5
         ],
@@ -7775,12 +7795,12 @@
         "adds": {
           "WAS": 5
         },
-        "consenter_ids": [
-          5
-        ],
         "drops": {
           "PIT": 5
         },
+        "consenter_ids": [
+          5
+        ],
         "roster_ids": [
           5
         ],
@@ -8091,6 +8111,17 @@
       "depth_chart_position": "QB"
     },
     {
+      "player_id": "5022",
+      "name": "Dallas Goedert",
+      "position": "TE",
+      "team": "PHI",
+      "status": "Active",
+      "injury_status": "Out",
+      "search_rank": 94,
+      "years_exp": 8,
+      "depth_chart_position": "TE"
+    },
+    {
       "player_id": "5012",
       "name": "Mark Andrews",
       "position": "TE",
@@ -8121,7 +8152,7 @@
       "injury_status": null,
       "search_rank": 123,
       "years_exp": 6,
-      "depth_chart_position": "SWR"
+      "depth_chart_position": null
     },
     {
       "player_id": "11603",
@@ -8144,6 +8175,17 @@
       "search_rank": 131,
       "years_exp": 9,
       "depth_chart_position": "TE"
+    },
+    {
+      "player_id": "5870",
+      "name": "Daniel Jones",
+      "position": "QB",
+      "team": "ATL",
+      "status": "Active",
+      "injury_status": null,
+      "search_rank": 132,
+      "years_exp": 7,
+      "depth_chart_position": null
     },
     {
       "player_id": "6865",
@@ -8275,7 +8317,7 @@
       "injury_status": null,
       "search_rank": 171,
       "years_exp": 4,
-      "depth_chart_position": "RWR"
+      "depth_chart_position": "LWR"
     },
     {
       "player_id": "11627",
@@ -8613,7 +8655,7 @@
       "position": "QB",
       "team": "CLE",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "search_rank": 291,
       "years_exp": 9,
       "depth_chart_position": "QB"
@@ -9331,7 +9373,7 @@
       "injury_status": null,
       "search_rank": 486,
       "years_exp": 0,
-      "depth_chart_position": "LWR"
+      "depth_chart_position": "SWR"
     },
     {
       "player_id": "13423",
@@ -9375,7 +9417,7 @@
       "injury_status": "PUP",
       "search_rank": 490,
       "years_exp": 2,
-      "depth_chart_position": "RWR"
+      "depth_chart_position": "LWR"
     },
     {
       "player_id": "12356",
@@ -9430,7 +9472,7 @@
       "injury_status": null,
       "search_rank": 496,
       "years_exp": 2,
-      "depth_chart_position": "RWR"
+      "depth_chart_position": "LWR"
     },
     {
       "player_id": "12511",
@@ -9694,7 +9736,7 @@
       "injury_status": null,
       "search_rank": 517,
       "years_exp": 2,
-      "depth_chart_position": "TE"
+      "depth_chart_position": null
     },
     {
       "player_id": "11571",
@@ -9706,28 +9748,6 @@
       "search_rank": 518,
       "years_exp": 2,
       "depth_chart_position": "RB"
-    },
-    {
-      "player_id": "12883",
-      "name": "Joshua Simon",
-      "position": "TE",
-      "team": "CAR",
-      "status": "Active",
-      "injury_status": null,
-      "search_rank": 519,
-      "years_exp": 1,
-      "depth_chart_position": null
-    },
-    {
-      "player_id": "8076",
-      "name": "Michael Bandy",
-      "position": "WR",
-      "team": "DEN",
-      "status": "Active",
-      "injury_status": null,
-      "search_rank": 519,
-      "years_exp": 5,
-      "depth_chart_position": null
     }
   ],
   "free_agents_by_position": {
@@ -9742,6 +9762,17 @@
         "search_rank": 87,
         "years_exp": 7,
         "depth_chart_position": "QB"
+      },
+      {
+        "player_id": "5870",
+        "name": "Daniel Jones",
+        "position": "QB",
+        "team": "ATL",
+        "status": "Active",
+        "injury_status": null,
+        "search_rank": 132,
+        "years_exp": 7,
+        "depth_chart_position": null
       },
       {
         "player_id": "138",
@@ -9793,7 +9824,7 @@
         "position": "QB",
         "team": "CLE",
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "search_rank": 291,
         "years_exp": 9,
         "depth_chart_position": "QB"
@@ -10251,7 +10282,7 @@
         "injury_status": null,
         "search_rank": 123,
         "years_exp": 6,
-        "depth_chart_position": "SWR"
+        "depth_chart_position": null
       },
       {
         "player_id": "6783",
@@ -10284,7 +10315,7 @@
         "injury_status": null,
         "search_rank": 171,
         "years_exp": 4,
-        "depth_chart_position": "RWR"
+        "depth_chart_position": "LWR"
       },
       {
         "player_id": "11627",
@@ -10669,7 +10700,7 @@
         "injury_status": null,
         "search_rank": 486,
         "years_exp": 0,
-        "depth_chart_position": "LWR"
+        "depth_chart_position": "SWR"
       },
       {
         "player_id": "5773",
@@ -10684,6 +10715,17 @@
       }
     ],
     "TE": [
+      {
+        "player_id": "5022",
+        "name": "Dallas Goedert",
+        "position": "TE",
+        "team": "PHI",
+        "status": "Active",
+        "injury_status": "Out",
+        "search_rank": 94,
+        "years_exp": 8,
+        "depth_chart_position": "TE"
+      },
       {
         "player_id": "5012",
         "name": "Mark Andrews",
@@ -11111,17 +11153,6 @@
         "injury_status": null,
         "search_rank": 471,
         "years_exp": 3,
-        "depth_chart_position": "TE"
-      },
-      {
-        "player_id": "13308",
-        "name": "Bauer Sharp",
-        "position": "TE",
-        "team": "TB",
-        "status": "Active",
-        "injury_status": null,
-        "search_rank": 472,
-        "years_exp": 0,
         "depth_chart_position": "TE"
       }
     ]
