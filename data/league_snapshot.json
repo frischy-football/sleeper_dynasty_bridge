@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-05T01:45:35.103886+00:00",
+  "generated_at_utc": "2026-12-05T10:36:19.465559+00:00",
   "league_id": "1328462469961613312",
   "sleeper_username": "mfrisch15",
   "my_user_id": "1265708049574670336",
@@ -131,7 +131,6 @@
       "st_ff": 1.0
     },
     "last_message_id": "1434689414910464000",
-    "draft_id": "1328462469970038784",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
@@ -140,6 +139,7 @@
     "last_message_text_map": null,
     "last_message_time": 1796419121057,
     "last_pinned_message_id": "1433317393865646080",
+    "draft_id": "1328462469970038784",
     "last_read_id": null,
     "previous_league_id": "1264762908156379136",
     "roster_positions": [
