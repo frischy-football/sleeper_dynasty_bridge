@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-06T00:57:16.136179+00:00",
+  "generated_at_utc": "2026-12-06T08:48:44.048199+00:00",
   "league_id": "1328462469961613312",
   "sleeper_username": "mfrisch15",
   "my_user_id": "1265708049574670336",
@@ -9532,7 +9532,7 @@
       "injury_status": null,
       "search_rank": 397,
       "years_exp": 6,
-      "depth_chart_position": null
+      "depth_chart_position": "RWR"
     },
     {
       "player_id": "13303",
@@ -9785,7 +9785,7 @@
       "injury_status": null,
       "search_rank": 454,
       "years_exp": 1,
-      "depth_chart_position": null
+      "depth_chart_position": "RB"
     },
     {
       "player_id": "12412",
@@ -10747,7 +10747,7 @@
         "injury_status": null,
         "search_rank": 454,
         "years_exp": 1,
-        "depth_chart_position": null
+        "depth_chart_position": "RB"
       },
       {
         "player_id": "12412",
@@ -11134,7 +11134,7 @@
         "injury_status": null,
         "search_rank": 397,
         "years_exp": 6,
-        "depth_chart_position": null
+        "depth_chart_position": "RWR"
       },
       {
         "player_id": "6154",
