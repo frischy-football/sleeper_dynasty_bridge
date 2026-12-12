@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-11T20:45:51.366407+00:00",
+  "generated_at_utc": "2026-12-12T11:00:15.685113+00:00",
   "league_id": "1328462469961613312",
   "sleeper_username": "mfrisch15",
   "my_user_id": "1265708049574670336",
@@ -303,7 +303,7 @@
           "position": "WR",
           "team": "GB",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 118,
           "years_exp": 1,
           "is_starter": false,
@@ -316,7 +316,7 @@
           "position": "TE",
           "team": "CLE",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 63,
           "years_exp": 1,
           "is_starter": false,
@@ -945,7 +945,7 @@
           "position": "RB",
           "team": "NYG",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 37,
           "years_exp": 1,
           "is_starter": true,
@@ -1101,7 +1101,7 @@
           "position": "WR",
           "team": "CLE",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 153,
           "years_exp": 0,
           "is_starter": true,
@@ -1231,7 +1231,7 @@
           "position": "WR",
           "team": "GB",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 64,
           "years_exp": 4,
           "is_starter": true,
@@ -1808,7 +1808,7 @@
           "position": "WR",
           "team": "CLE",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 111,
           "years_exp": 0,
           "is_starter": false,
@@ -2411,7 +2411,7 @@
           "position": "WR",
           "team": "NYG",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 27,
           "years_exp": 2,
           "is_starter": true,
@@ -3365,7 +3365,7 @@
           "position": "WR",
           "team": "PHI",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 33,
           "years_exp": 5,
           "is_starter": true,
@@ -3478,7 +3478,7 @@
           "position": "RB",
           "team": "SEA",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 161,
           "years_exp": 3,
           "is_starter": false,
@@ -3530,7 +3530,7 @@
           "position": "RB",
           "team": "LAC",
           "status": "Active",
-          "injury_status": "Doubtful",
+          "injury_status": "Out",
           "search_rank": 141,
           "years_exp": 2,
           "is_starter": false,
@@ -3686,7 +3686,7 @@
           "position": "RB",
           "team": "LAR",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 13,
           "years_exp": 4,
           "is_starter": true,
@@ -9245,7 +9245,7 @@
       "position": "TE",
       "team": "PHI",
       "status": "Active",
-      "injury_status": "Doubtful",
+      "injury_status": "Out",
       "search_rank": 94,
       "years_exp": 8,
       "depth_chart_position": "TE"
@@ -9289,7 +9289,7 @@
       "position": "TE",
       "team": "LAC",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 131,
       "years_exp": 9,
       "depth_chart_position": "TE"
@@ -9399,7 +9399,7 @@
       "position": "WR",
       "team": "CLE",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 160,
       "years_exp": 6,
       "depth_chart_position": "RWR"
@@ -9410,7 +9410,7 @@
       "position": "WR",
       "team": "HOU",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "search_rank": 164,
       "years_exp": 3,
       "depth_chart_position": "RWR"
@@ -9652,7 +9652,7 @@
       "position": "WR",
       "team": "CLE",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 242,
       "years_exp": 2,
       "depth_chart_position": "SWR"
@@ -10114,7 +10114,7 @@
       "position": "QB",
       "team": "SF",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 403,
       "years_exp": 5,
       "depth_chart_position": "QB"
@@ -10395,17 +10395,6 @@
       "depth_chart_position": "QB"
     },
     {
-      "player_id": "13277",
-      "name": "CJ Donaldson",
-      "position": "RB",
-      "team": "NO",
-      "status": "Active",
-      "injury_status": "IR",
-      "search_rank": 466,
-      "years_exp": 0,
-      "depth_chart_position": "RB"
-    },
-    {
       "player_id": "6957",
       "name": "James Proche II",
       "position": "WR",
@@ -10444,7 +10433,7 @@
       "position": "TE",
       "team": "PIT",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 471,
       "years_exp": 3,
       "depth_chart_position": "TE"
@@ -10664,7 +10653,7 @@
       "position": "WR",
       "team": "HOU",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 498,
       "years_exp": 3,
       "depth_chart_position": "SWR"
@@ -10877,6 +10866,17 @@
       "search_rank": 512,
       "years_exp": 1,
       "depth_chart_position": null
+    },
+    {
+      "player_id": "13434",
+      "name": "Will Kacmarek",
+      "position": "TE",
+      "team": "MIA",
+      "status": "Active",
+      "injury_status": null,
+      "search_rank": 514,
+      "years_exp": 0,
+      "depth_chart_position": "TE"
     }
   ],
   "free_agents_by_position": {
@@ -11019,7 +11019,7 @@
         "position": "QB",
         "team": "SF",
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "search_rank": 403,
         "years_exp": 5,
         "depth_chart_position": "QB"
@@ -11258,17 +11258,6 @@
         "depth_chart_position": null
       },
       {
-        "player_id": "13277",
-        "name": "CJ Donaldson",
-        "position": "RB",
-        "team": "NO",
-        "status": "Active",
-        "injury_status": "IR",
-        "search_rank": 466,
-        "years_exp": 0,
-        "depth_chart_position": "RB"
-      },
-      {
         "player_id": "12491",
         "name": "Corey Kiner",
         "position": "RB",
@@ -11375,7 +11364,7 @@
         "position": "WR",
         "team": "CLE",
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "search_rank": 160,
         "years_exp": 6,
         "depth_chart_position": "RWR"
@@ -11386,7 +11375,7 @@
         "position": "WR",
         "team": "HOU",
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "search_rank": 164,
         "years_exp": 3,
         "depth_chart_position": "RWR"
@@ -11518,7 +11507,7 @@
         "position": "WR",
         "team": "CLE",
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "search_rank": 242,
         "years_exp": 2,
         "depth_chart_position": "SWR"
@@ -11806,7 +11795,7 @@
         "position": "TE",
         "team": "PHI",
         "status": "Active",
-        "injury_status": "Doubtful",
+        "injury_status": "Out",
         "search_rank": 94,
         "years_exp": 8,
         "depth_chart_position": "TE"
@@ -11850,7 +11839,7 @@
         "position": "TE",
         "team": "LAC",
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "search_rank": 131,
         "years_exp": 9,
         "depth_chart_position": "TE"
