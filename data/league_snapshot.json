@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-13T02:48:22.724429+00:00",
+  "generated_at_utc": "2026-12-13T17:29:03.507892+00:00",
   "league_id": "1328462469961613312",
   "sleeper_username": "mfrisch15",
   "my_user_id": "1265708049574670336",
@@ -81,11 +81,6 @@
     "avatar": null,
     "company_id": null,
     "league_id": "1328462469961613312",
-    "shard": 176,
-    "season": "2026",
-    "season_type": "regular",
-    "sport": "nfl",
-    "last_message_id": "1437195122537148416",
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 4.0,
@@ -131,17 +126,27 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 1.0
     },
+    "season": "2026",
+    "season_type": "regular",
+    "shard": 176,
+    "sport": "nfl",
+    "last_message_id": "1437889998987735040",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1797016528309,
+    "last_message_time": 1797182199764,
     "last_pinned_message_id": "1433317393865646080",
     "draft_id": "1328462469970038784",
     "last_read_id": null,
     "previous_league_id": "1264762908156379136",
+    "bracket_id": null,
+    "bracket_overrides_id": null,
+    "group_id": null,
+    "loser_bracket_id": null,
+    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -165,11 +170,6 @@
       "BN",
       "BN"
     ],
-    "bracket_id": null,
-    "bracket_overrides_id": null,
-    "group_id": null,
-    "loser_bracket_id": null,
-    "loser_bracket_overrides_id": null,
     "total_rosters": 10
   },
   "manager_rosters": [
@@ -290,7 +290,7 @@
           "position": "RB",
           "team": "MIA",
           "status": "Active",
-          "injury_status": "Doubtful",
+          "injury_status": "Out",
           "search_rank": 385,
           "years_exp": 1,
           "is_starter": false,
@@ -1049,7 +1049,7 @@
           "position": "RB",
           "team": "BAL",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Out",
           "search_rank": 412,
           "years_exp": 0,
           "is_starter": false,
@@ -1373,7 +1373,7 @@
           "injury_status": null,
           "search_rank": 185,
           "years_exp": 1,
-          "is_starter": false,
+          "is_starter": true,
           "is_reserve": false,
           "is_taxi": false
         },
@@ -1386,7 +1386,7 @@
           "injury_status": null,
           "search_rank": 12,
           "years_exp": 1,
-          "is_starter": false,
+          "is_starter": true,
           "is_reserve": false,
           "is_taxi": false
         },
@@ -1539,10 +1539,10 @@
           "position": "RB",
           "team": "CHI",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "search_rank": 46,
           "years_exp": 6,
-          "is_starter": true,
+          "is_starter": false,
           "is_reserve": false,
           "is_taxi": false
         },
@@ -1617,7 +1617,7 @@
           "position": "RB",
           "team": "PHI",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 147,
           "years_exp": 3,
           "is_starter": false,
@@ -1733,7 +1733,7 @@
           "injury_status": null,
           "search_rank": 527,
           "years_exp": 2,
-          "is_starter": false,
+          "is_starter": true,
           "is_reserve": false,
           "is_taxi": false
         },
@@ -1899,11 +1899,11 @@
           "position": "RB",
           "team": "DET",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 151,
           "years_exp": 4,
           "is_starter": false,
-          "is_reserve": true,
+          "is_reserve": false,
           "is_taxi": false
         },
         {
@@ -1912,10 +1912,10 @@
           "position": "RB",
           "team": "DET",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "search_rank": 1,
           "years_exp": 3,
-          "is_starter": true,
+          "is_starter": false,
           "is_reserve": false,
           "is_taxi": false
         },
@@ -1981,19 +1981,6 @@
           "search_rank": null,
           "years_exp": null,
           "is_starter": true,
-          "is_reserve": false,
-          "is_taxi": false
-        },
-        {
-          "player_id": "DET",
-          "name": "Detroit Lions",
-          "position": "DEF",
-          "team": "DET",
-          "status": null,
-          "injury_status": null,
-          "search_rank": null,
-          "years_exp": null,
-          "is_starter": false,
           "is_reserve": false,
           "is_taxi": false
         },
@@ -2324,7 +2311,7 @@
           "position": "WR",
           "team": "HOU",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 187,
           "years_exp": 3,
           "is_starter": false,
@@ -2779,19 +2766,6 @@
           "is_taxi": false
         },
         {
-          "player_id": "11637",
-          "name": "Keon Coleman",
-          "position": "WR",
-          "team": "BUF",
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 206,
-          "years_exp": 2,
-          "is_starter": false,
-          "is_reserve": false,
-          "is_taxi": false
-        },
-        {
           "player_id": "11783",
           "name": "Ryan Flournoy",
           "position": "WR",
@@ -2891,7 +2865,7 @@
           "injury_status": null,
           "search_rank": 95,
           "years_exp": 1,
-          "is_starter": true,
+          "is_starter": false,
           "is_reserve": false,
           "is_taxi": false
         },
@@ -2927,7 +2901,7 @@
           "position": "WR",
           "team": "TB",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "search_rank": 88,
           "years_exp": 9,
           "is_starter": false,
@@ -2943,6 +2917,19 @@
           "injury_status": null,
           "search_rank": 39,
           "years_exp": 9,
+          "is_starter": true,
+          "is_reserve": false,
+          "is_taxi": false
+        },
+        {
+          "player_id": "4993",
+          "name": "Mike Gesicki",
+          "position": "TE",
+          "team": "CIN",
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 396,
+          "years_exp": 8,
           "is_starter": true,
           "is_reserve": false,
           "is_taxi": false
@@ -2966,10 +2953,10 @@
           "position": "TE",
           "team": "ATL",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 67,
           "years_exp": 5,
-          "is_starter": true,
+          "is_starter": false,
           "is_reserve": false,
           "is_taxi": false
         },
@@ -3047,7 +3034,7 @@
           "injury_status": null,
           "search_rank": 111,
           "years_exp": 3,
-          "is_starter": false,
+          "is_starter": true,
           "is_reserve": false,
           "is_taxi": false
         },
@@ -4076,7 +4063,7 @@
       "starters": [
         "3163",
         "4034",
-        "6790",
+        "12507",
         "7547",
         "8144",
         "12499",
@@ -4154,7 +4141,6 @@
         "9501",
         "9754",
         "CLE",
-        "DET",
         "LAR"
       ],
       "roster_id": 5,
@@ -4162,13 +4148,13 @@
       "matchup_id": 5,
       "starters": [
         "12522",
-        "9221",
         "11584",
+        "11586",
         "13298",
         "12526",
         "8112",
         "1466",
-        "11586",
+        "11729",
         "11786",
         "CLE"
       ],
@@ -4209,7 +4195,6 @@
         "9501": 8.1,
         "9754": 0.0,
         "CLE": 0.0,
-        "DET": 0.0,
         "LAR": 0.0
       }
     },
@@ -4389,7 +4374,6 @@
         "10222",
         "11576",
         "11635",
-        "11637",
         "11783",
         "11792",
         "12492",
@@ -4402,6 +4386,7 @@
         "13413",
         "4037",
         "4046",
+        "4993",
         "5045",
         "7553",
         "7564",
@@ -4424,8 +4409,8 @@
         "7564",
         "11635",
         "9997",
-        "7553",
-        "12533",
+        "4993",
+        "9500",
         "11792",
         "SF"
       ],
@@ -4445,7 +4430,6 @@
         "10222": 0.0,
         "11576": 0.0,
         "11635": 0.0,
-        "11637": 0.0,
         "11783": 0.0,
         "11792": 6.0,
         "12492": 0.0,
@@ -4458,6 +4442,7 @@
         "13413": 0.0,
         "4037": 0.0,
         "4046": 0.0,
+        "4993": 0.0,
         "5045": 0.0,
         "7553": 0.0,
         "7564": 0.0,
@@ -8239,6 +8224,54 @@
         "status": "complete",
         "type": "free_agent",
         "metadata": null,
+        "created": 1797182199732,
+        "settings": null,
+        "leg": 14,
+        "draft_picks": [],
+        "creator": "1126265615670505472",
+        "transaction_id": "1437889998853529600",
+        "adds": null,
+        "drops": {
+          "DET": 5
+        },
+        "consenter_ids": [
+          5
+        ],
+        "roster_ids": [
+          5
+        ],
+        "status_updated": 1797182199732,
+        "waiver_budget": []
+      },
+      {
+        "status": "complete",
+        "type": "free_agent",
+        "metadata": null,
+        "created": 1797178367409,
+        "settings": null,
+        "leg": 14,
+        "draft_picks": [],
+        "creator": "1265708049574670336",
+        "transaction_id": "1437873924925825024",
+        "adds": {
+          "4993": 8
+        },
+        "drops": {
+          "11637": 8
+        },
+        "consenter_ids": [
+          8
+        ],
+        "roster_ids": [
+          8
+        ],
+        "status_updated": 1797178367409,
+        "waiver_budget": []
+      },
+      {
+        "status": "complete",
+        "type": "free_agent",
+        "metadata": null,
         "created": 1797016528281,
         "settings": null,
         "leg": 14,
@@ -9564,9 +9597,20 @@
       "position": "WR",
       "team": "BAL",
       "status": "Active",
-      "injury_status": "Doubtful",
+      "injury_status": "Out",
       "search_rank": 203,
       "years_exp": 5,
+      "depth_chart_position": "LWR"
+    },
+    {
+      "player_id": "11637",
+      "name": "Keon Coleman",
+      "position": "WR",
+      "team": "BUF",
+      "status": "Active",
+      "injury_status": null,
+      "search_rank": 206,
+      "years_exp": 2,
       "depth_chart_position": "LWR"
     },
     {
@@ -9663,7 +9707,7 @@
       "position": "TE",
       "team": "NYJ",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 243,
       "years_exp": 4,
       "depth_chart_position": "TE"
@@ -9762,7 +9806,7 @@
       "position": "WR",
       "team": "DET",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "search_rank": 287,
       "years_exp": 11,
       "depth_chart_position": "SWR"
@@ -9927,7 +9971,7 @@
       "position": "TE",
       "team": "CAR",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "search_rank": 355,
       "years_exp": 11,
       "depth_chart_position": "TE"
@@ -9982,7 +10026,7 @@
       "position": "QB",
       "team": "DEN",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 371,
       "years_exp": 5,
       "depth_chart_position": "QB"
@@ -10074,17 +10118,6 @@
       "search_rank": 395,
       "years_exp": 4,
       "depth_chart_position": "RWR"
-    },
-    {
-      "player_id": "4993",
-      "name": "Mike Gesicki",
-      "position": "TE",
-      "team": "CIN",
-      "status": "Active",
-      "injury_status": null,
-      "search_rank": 396,
-      "years_exp": 8,
-      "depth_chart_position": "TE"
     },
     {
       "player_id": "7066",
@@ -10356,7 +10389,7 @@
       "position": "TE",
       "team": "HOU",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 454,
       "years_exp": 5,
       "depth_chart_position": "TE"
@@ -10499,7 +10532,7 @@
       "position": "WR",
       "team": "NO",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "search_rank": 486,
       "years_exp": 0,
       "depth_chart_position": "SWR"
@@ -10997,7 +11030,7 @@
         "position": "QB",
         "team": "DEN",
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Out",
         "search_rank": 371,
         "years_exp": 5,
         "depth_chart_position": "QB"
@@ -11474,9 +11507,20 @@
         "position": "WR",
         "team": "BAL",
         "status": "Active",
-        "injury_status": "Doubtful",
+        "injury_status": "Out",
         "search_rank": 203,
         "years_exp": 5,
+        "depth_chart_position": "LWR"
+      },
+      {
+        "player_id": "11637",
+        "name": "Keon Coleman",
+        "position": "WR",
+        "team": "BUF",
+        "status": "Active",
+        "injury_status": null,
+        "search_rank": 206,
+        "years_exp": 2,
         "depth_chart_position": "LWR"
       },
       {
@@ -11573,7 +11617,7 @@
         "position": "WR",
         "team": "DET",
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "search_rank": 287,
         "years_exp": 11,
         "depth_chart_position": "SWR"
@@ -11775,17 +11819,6 @@
         "search_rank": 453,
         "years_exp": 0,
         "depth_chart_position": null
-      },
-      {
-        "player_id": "6957",
-        "name": "James Proche II",
-        "position": "WR",
-        "team": "TEN",
-        "status": "Active",
-        "injury_status": null,
-        "search_rank": 466,
-        "years_exp": 6,
-        "depth_chart_position": null
       }
     ],
     "TE": [
@@ -11938,7 +11971,7 @@
         "position": "TE",
         "team": "NYJ",
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Out",
         "search_rank": 243,
         "years_exp": 4,
         "depth_chart_position": "TE"
@@ -12037,7 +12070,7 @@
         "position": "TE",
         "team": "CAR",
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "search_rank": 355,
         "years_exp": 11,
         "depth_chart_position": "TE"
@@ -12106,17 +12139,6 @@
         "injury_status": null,
         "search_rank": 392,
         "years_exp": 4,
-        "depth_chart_position": "TE"
-      },
-      {
-        "player_id": "4993",
-        "name": "Mike Gesicki",
-        "position": "TE",
-        "team": "CIN",
-        "status": "Active",
-        "injury_status": null,
-        "search_rank": 396,
-        "years_exp": 8,
         "depth_chart_position": "TE"
       },
       {
@@ -12202,7 +12224,7 @@
         "position": "TE",
         "team": "HOU",
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Out",
         "search_rank": 454,
         "years_exp": 5,
         "depth_chart_position": "TE"
@@ -12227,6 +12249,17 @@
         "injury_status": null,
         "search_rank": 462,
         "years_exp": 9,
+        "depth_chart_position": "TE"
+      },
+      {
+        "player_id": "9479",
+        "name": "Darnell Washington",
+        "position": "TE",
+        "team": "PIT",
+        "status": "Active",
+        "injury_status": null,
+        "search_rank": 471,
+        "years_exp": 3,
         "depth_chart_position": "TE"
       }
     ]
