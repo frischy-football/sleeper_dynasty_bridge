@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-16T12:19:11.180650+00:00",
+  "generated_at_utc": "2026-12-16T21:41:00.444372+00:00",
   "league_id": "1328462469961613312",
   "sleeper_username": "mfrisch15",
   "my_user_id": "1265708049574670336",
@@ -81,10 +81,6 @@
     "avatar": null,
     "company_id": null,
     "league_id": "1328462469961613312",
-    "shard": 176,
-    "season": "2026",
-    "season_type": "regular",
-    "sport": "nfl",
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 4.0,
@@ -130,18 +126,27 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 1.0
     },
-    "last_message_id": "1438840369390297088",
+    "season": "2026",
+    "season_type": "regular",
+    "shard": 176,
+    "sport": "nfl",
+    "last_message_id": "1439025882713841664",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1797408785725,
+    "last_message_time": 1797453015549,
     "last_pinned_message_id": "1433317393865646080",
-    "last_read_id": null,
     "draft_id": "1328462469970038784",
+    "last_read_id": null,
     "previous_league_id": "1264762908156379136",
+    "bracket_id": 1438817424517365760,
+    "bracket_overrides_id": null,
+    "group_id": null,
+    "loser_bracket_id": 1438817424521560064,
+    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -165,11 +170,6 @@
       "BN",
       "BN"
     ],
-    "bracket_id": 1438817424517365760,
-    "bracket_overrides_id": null,
-    "group_id": null,
-    "loser_bracket_id": 1438817424521560064,
-    "loser_bracket_overrides_id": null,
     "total_rosters": 10
   },
   "manager_rosters": [
@@ -277,7 +277,7 @@
           "position": "RB",
           "team": "MIA",
           "status": "Active",
-          "injury_status": "Doubtful",
+          "injury_status": "Questionable",
           "search_rank": 385,
           "years_exp": 1,
           "is_starter": false,
@@ -303,7 +303,7 @@
           "position": "TE",
           "team": "CLE",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 63,
           "years_exp": 1,
           "is_starter": true,
@@ -472,7 +472,7 @@
           "position": "RB",
           "team": "WAS",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 125,
           "years_exp": 4,
           "is_starter": false,
@@ -619,19 +619,6 @@
           "is_taxi": false
         },
         {
-          "player_id": "12520",
-          "name": "Xavier Restrepo",
-          "position": "WR",
-          "team": "TEN",
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 633,
-          "years_exp": 1,
-          "is_starter": false,
-          "is_reserve": false,
-          "is_taxi": false
-        },
-        {
           "player_id": "12524",
           "name": "Shedeur Sanders",
           "position": "QB",
@@ -640,7 +627,7 @@
           "injury_status": null,
           "search_rank": 227,
           "years_exp": 1,
-          "is_starter": false,
+          "is_starter": true,
           "is_reserve": false,
           "is_taxi": false
         },
@@ -653,7 +640,7 @@
           "injury_status": null,
           "search_rank": 61,
           "years_exp": 1,
-          "is_starter": true,
+          "is_starter": false,
           "is_reserve": false,
           "is_taxi": false
         },
@@ -682,6 +669,19 @@
           "is_starter": false,
           "is_reserve": false,
           "is_taxi": false
+        },
+        {
+          "player_id": "13273",
+          "name": "Josh Cuevas",
+          "position": "TE",
+          "team": "BAL",
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 672,
+          "years_exp": 0,
+          "is_starter": false,
+          "is_reserve": false,
+          "is_taxi": true
         },
         {
           "player_id": "13297",
@@ -733,7 +733,7 @@
           "years_exp": 0,
           "is_starter": false,
           "is_reserve": false,
-          "is_taxi": true
+          "is_taxi": false
         },
         {
           "player_id": "13968",
@@ -809,7 +809,7 @@
           "injury_status": null,
           "search_rank": 105,
           "years_exp": 4,
-          "is_starter": false,
+          "is_starter": true,
           "is_reserve": false,
           "is_taxi": false
         },
@@ -874,7 +874,7 @@
           "injury_status": null,
           "search_rank": 102,
           "years_exp": 3,
-          "is_starter": true,
+          "is_starter": false,
           "is_reserve": false,
           "is_taxi": false
         },
@@ -887,7 +887,7 @@
           "injury_status": null,
           "search_rank": null,
           "years_exp": null,
-          "is_starter": false,
+          "is_starter": true,
           "is_reserve": false,
           "is_taxi": false
         },
@@ -900,7 +900,7 @@
           "injury_status": null,
           "search_rank": null,
           "years_exp": null,
-          "is_starter": true,
+          "is_starter": false,
           "is_reserve": false,
           "is_taxi": false
         }
@@ -926,6 +926,32 @@
         "wins": 4
       },
       "players": [
+        {
+          "player_id": "11579",
+          "name": "Audric Estime",
+          "position": "RB",
+          "team": "NO",
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 190,
+          "years_exp": 2,
+          "is_starter": false,
+          "is_reserve": false,
+          "is_taxi": false
+        },
+        {
+          "player_id": "11648",
+          "name": "Kedon Slovis",
+          "position": "QB",
+          "team": "ARI",
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 591,
+          "years_exp": 2,
+          "is_starter": true,
+          "is_reserve": false,
+          "is_taxi": false
+        },
         {
           "player_id": "11655",
           "name": "Tyrone Tracy Jr.",
@@ -1000,7 +1026,7 @@
           "injury_status": "Questionable",
           "search_rank": 45,
           "years_exp": 1,
-          "is_starter": true,
+          "is_starter": false,
           "is_reserve": false,
           "is_taxi": false
         },
@@ -1026,7 +1052,7 @@
           "injury_status": null,
           "search_rank": 151,
           "years_exp": 0,
-          "is_starter": false,
+          "is_starter": true,
           "is_reserve": false,
           "is_taxi": false
         },
@@ -1039,9 +1065,9 @@
           "injury_status": "Questionable",
           "search_rank": 199,
           "years_exp": 0,
-          "is_starter": true,
+          "is_starter": false,
           "is_reserve": false,
-          "is_taxi": false
+          "is_taxi": true
         },
         {
           "player_id": "13305",
@@ -1065,9 +1091,9 @@
           "injury_status": null,
           "search_rank": 196,
           "years_exp": 0,
-          "is_starter": false,
+          "is_starter": true,
           "is_reserve": false,
-          "is_taxi": true
+          "is_taxi": false
         },
         {
           "player_id": "13337",
@@ -1094,19 +1120,6 @@
           "is_starter": false,
           "is_reserve": false,
           "is_taxi": true
-        },
-        {
-          "player_id": "1373",
-          "name": "Geno Smith",
-          "position": "QB",
-          "team": "NYJ",
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 210,
-          "years_exp": 13,
-          "is_starter": true,
-          "is_reserve": false,
-          "is_taxi": false
         },
         {
           "player_id": "4018",
@@ -1168,19 +1181,6 @@
           "status": "Inactive",
           "injury_status": "IR",
           "search_rank": 86,
-          "years_exp": 5,
-          "is_starter": false,
-          "is_reserve": false,
-          "is_taxi": false
-        },
-        {
-          "player_id": "7694",
-          "name": "Tommy Tremble",
-          "position": "TE",
-          "team": "CAR",
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 597,
           "years_exp": 5,
           "is_starter": false,
           "is_reserve": false,
@@ -1513,7 +1513,7 @@
           "position": "RB",
           "team": "TEN",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 63,
           "years_exp": 7,
           "is_starter": true,
@@ -1691,10 +1691,10 @@
           "position": "RB",
           "team": "TB",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 32,
           "years_exp": 2,
-          "is_starter": true,
+          "is_starter": false,
           "is_reserve": false,
           "is_taxi": false
         },
@@ -1719,19 +1719,6 @@
           "status": "Active",
           "injury_status": null,
           "search_rank": 122,
-          "years_exp": 2,
-          "is_starter": false,
-          "is_reserve": false,
-          "is_taxi": false
-        },
-        {
-          "player_id": "11729",
-          "name": "Sione Vaki",
-          "position": "RB",
-          "team": "DET",
-          "status": "Active",
-          "injury_status": "Questionable",
-          "search_rank": 527,
           "years_exp": 2,
           "is_starter": false,
           "is_reserve": false,
@@ -1811,7 +1798,7 @@
           "injury_status": null,
           "search_rank": 111,
           "years_exp": 0,
-          "is_starter": false,
+          "is_starter": true,
           "is_reserve": false,
           "is_taxi": false
         },
@@ -1989,6 +1976,19 @@
           "name": "Los Angeles Rams",
           "position": "DEF",
           "team": "LAR",
+          "status": null,
+          "injury_status": null,
+          "search_rank": null,
+          "years_exp": null,
+          "is_starter": false,
+          "is_reserve": false,
+          "is_taxi": false
+        },
+        {
+          "player_id": "NYJ",
+          "name": "New York Jets",
+          "position": "DEF",
+          "team": "NYJ",
           "status": null,
           "injury_status": null,
           "search_rank": null,
@@ -2259,7 +2259,7 @@
           "position": "RB",
           "team": "DAL",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 30,
           "years_exp": 5,
           "is_starter": true,
@@ -2567,7 +2567,7 @@
           "position": "TE",
           "team": "MIN",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 128,
           "years_exp": 7,
           "is_starter": true,
@@ -2927,7 +2927,7 @@
           "position": "WR",
           "team": "TB",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 88,
           "years_exp": 9,
           "is_starter": false,
@@ -2966,7 +2966,7 @@
           "position": "TE",
           "team": "ATL",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 67,
           "years_exp": 5,
           "is_starter": true,
@@ -3147,7 +3147,7 @@
           "injury_status": null,
           "search_rank": 81,
           "years_exp": 3,
-          "is_starter": false,
+          "is_starter": true,
           "is_reserve": false,
           "is_taxi": false
         },
@@ -3178,19 +3178,6 @@
           "is_taxi": false
         },
         {
-          "player_id": "11603",
-          "name": "AJ Barner",
-          "position": "TE",
-          "team": "SEA",
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 126,
-          "years_exp": 2,
-          "is_starter": false,
-          "is_reserve": false,
-          "is_taxi": false
-        },
-        {
           "player_id": "11625",
           "name": "Adonai Mitchell",
           "position": "WR",
@@ -3213,6 +3200,19 @@
           "search_rank": 174,
           "years_exp": 2,
           "is_starter": false,
+          "is_reserve": false,
+          "is_taxi": false
+        },
+        {
+          "player_id": "1166",
+          "name": "Kirk Cousins",
+          "position": "QB",
+          "team": "MIN",
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 260,
+          "years_exp": 14,
+          "is_starter": true,
           "is_reserve": false,
           "is_taxi": false
         },
@@ -3251,7 +3251,7 @@
           "injury_status": null,
           "search_rank": 108,
           "years_exp": 0,
-          "is_starter": true,
+          "is_starter": false,
           "is_reserve": false,
           "is_taxi": false
         },
@@ -3420,7 +3420,7 @@
           "injury_status": null,
           "search_rank": 137,
           "years_exp": 4,
-          "is_starter": true,
+          "is_starter": false,
           "is_reserve": false,
           "is_taxi": false
         },
@@ -3438,10 +3438,10 @@
           "is_taxi": false
         },
         {
-          "player_id": "PHI",
-          "name": "Philadelphia Eagles",
+          "player_id": "WAS",
+          "name": "Washington Commanders",
           "position": "DEF",
-          "team": "PHI",
+          "team": "WAS",
           "status": null,
           "injury_status": null,
           "search_rank": null,
@@ -3686,7 +3686,7 @@
           "position": "RB",
           "team": "LAR",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 13,
           "years_exp": 4,
           "is_starter": true,
@@ -3711,8 +3711,8 @@
           "name": "Tucker Kraft",
           "position": "TE",
           "team": "GB",
-          "status": "Active",
-          "injury_status": "Out",
+          "status": "Inactive",
+          "injury_status": "IR",
           "search_rank": 65,
           "years_exp": 3,
           "is_starter": true,
@@ -3869,11 +3869,11 @@
         "12472",
         "12514",
         "12519",
-        "12520",
         "12524",
         "12534",
         "12718",
         "12787",
+        "13273",
         "13297",
         "13322",
         "13411",
@@ -3925,11 +3925,11 @@
         "12472": 0.0,
         "12514": 0.0,
         "12519": 0.0,
-        "12520": 0.0,
         "12524": 0.0,
         "12534": 0.0,
         "12718": 0.0,
         "12787": 0.0,
+        "13273": 0.0,
         "13297": 0.0,
         "13322": 0.0,
         "13411": 0.0,
@@ -3952,6 +3952,8 @@
     {
       "points": 0.0,
       "players": [
+        "11579",
+        "11648",
         "11655",
         "12481",
         "12484",
@@ -3965,13 +3967,11 @@
         "13317",
         "13337",
         "13346",
-        "1373",
         "4018",
         "4881",
         "5927",
         "7042",
         "7567",
-        "7694",
         "8130",
         "8148",
         "8154",
@@ -3984,14 +3984,14 @@
       "custom_points": null,
       "matchup_id": 4,
       "starters": [
-        "1373",
+        "11648",
         "12527",
         "12481",
         "8167",
         "8148",
-        "13296",
+        "13276",
         "8130",
-        "12512",
+        "13317",
         "7042",
         "SEA"
       ],
@@ -4008,6 +4008,8 @@
         0.0
       ],
       "players_points": {
+        "11579": 0.0,
+        "11648": 0.0,
         "11655": 0.0,
         "12481": 0.0,
         "12484": 0.0,
@@ -4021,13 +4023,11 @@
         "13317": 0.0,
         "13337": 0.0,
         "13346": 0.0,
-        "1373": 0.0,
         "4018": 0.0,
         "4881": 0.0,
         "5927": 0.0,
         "7042": 0.0,
         "7567": 0.0,
-        "7694": 0.0,
         "8130": 0.0,
         "8148": 0.0,
         "8154": 0.0,
@@ -4132,7 +4132,6 @@
         "11584",
         "11586",
         "11624",
-        "11729",
         "11786",
         "12469",
         "12522",
@@ -4152,7 +4151,8 @@
         "9501",
         "9754",
         "CLE",
-        "LAR"
+        "LAR",
+        "NYJ"
       ],
       "roster_id": 5,
       "custom_points": null,
@@ -4160,12 +4160,12 @@
       "starters": [
         "9228",
         "9221",
-        "11584",
+        "11586",
         "9487",
         "12526",
         "8112",
         "1466",
-        "11586",
+        "13298",
         "11786",
         "CLE"
       ],
@@ -4186,7 +4186,6 @@
         "11584": 0.0,
         "11586": 0.0,
         "11624": 0.0,
-        "11729": 0.0,
         "11786": 0.0,
         "12469": 0.0,
         "12522": 0.0,
@@ -4206,7 +4205,8 @@
         "9501": 0.0,
         "9754": 0.0,
         "CLE": 0.0,
-        "LAR": 0.0
+        "LAR": 0.0,
+        "NYJ": 0.0
       }
     },
     {
@@ -4477,9 +4477,9 @@
         "10236",
         "11565",
         "11577",
-        "11603",
         "11625",
         "11643",
+        "1166",
         "12489",
         "12545",
         "13269",
@@ -4497,22 +4497,22 @@
         "8142",
         "8210",
         "8228",
-        "PHI"
+        "WAS"
       ],
       "roster_id": 9,
       "custom_points": null,
       "matchup_id": 1,
       "starters": [
-        "13269",
+        "1166",
         "12489",
-        "7611",
+        "8228",
         "7526",
         "13279",
         "7525",
-        "8210",
-        "8228",
+        "10236",
+        "7611",
         "5119",
-        "PHI"
+        "WAS"
       ],
       "starters_points": [
         0.0,
@@ -4532,9 +4532,9 @@
         "10236": 0.0,
         "11565": 0.0,
         "11577": 0.0,
-        "11603": 0.0,
         "11625": 0.0,
         "11643": 0.0,
+        "1166": 0.0,
         "12489": 0.0,
         "12545": 0.0,
         "13269": 0.0,
@@ -4552,7 +4552,7 @@
         "8142": 0.0,
         "8210": 0.0,
         "8228": 0.0,
-        "PHI": 0.0
+        "WAS": 0.0
       }
     },
     {
@@ -5754,10 +5754,10 @@
         "adds": {
           "12185": 4
         },
+        "drops": null,
         "consenter_ids": [
           4
         ],
-        "drops": null,
         "roster_ids": [
           4
         ],
@@ -5783,10 +5783,10 @@
         "adds": {
           "12185": 2
         },
+        "drops": null,
         "consenter_ids": [
           2
         ],
-        "drops": null,
         "roster_ids": [
           2
         ],
@@ -5811,10 +5811,10 @@
         "adds": {
           "12185": 2
         },
+        "drops": null,
         "consenter_ids": [
           2
         ],
-        "drops": null,
         "roster_ids": [
           2
         ],
@@ -5840,12 +5840,12 @@
         "adds": {
           "2020": 2
         },
-        "consenter_ids": [
-          2
-        ],
         "drops": {
           "13968": 2
         },
+        "consenter_ids": [
+          2
+        ],
         "roster_ids": [
           2
         ],
@@ -5871,10 +5871,10 @@
         "adds": {
           "10218": 2
         },
+        "drops": null,
         "consenter_ids": [
           2
         ],
-        "drops": null,
         "roster_ids": [
           2
         ],
@@ -5900,10 +5900,10 @@
         "adds": {
           "12520": 2
         },
+        "drops": null,
         "consenter_ids": [
           2
         ],
-        "drops": null,
         "roster_ids": [
           2
         ],
@@ -5929,10 +5929,10 @@
         "adds": {
           "11729": 2
         },
+        "drops": null,
         "consenter_ids": [
           2
         ],
-        "drops": null,
         "roster_ids": [
           2
         ],
@@ -5957,10 +5957,10 @@
         "adds": {
           "13670": 3
         },
+        "drops": null,
         "consenter_ids": [
           3
         ],
-        "drops": null,
         "roster_ids": [
           3
         ],
@@ -5985,10 +5985,10 @@
         "adds": {
           "8161": 3
         },
+        "drops": null,
         "consenter_ids": [
           3
         ],
-        "drops": null,
         "roster_ids": [
           3
         ],
@@ -6006,12 +6006,12 @@
         "creator": "1264778915197505536",
         "transaction_id": "1436076769332445184",
         "adds": null,
-        "consenter_ids": [
-          3
-        ],
         "drops": {
           "6130": 3
         },
+        "consenter_ids": [
+          3
+        ],
         "roster_ids": [
           3
         ],
@@ -6029,12 +6029,12 @@
         "creator": "1264778915197505536",
         "transaction_id": "1436076649157267456",
         "adds": null,
-        "consenter_ids": [
-          3
-        ],
         "drops": {
           "11559": 3
         },
+        "consenter_ids": [
+          3
+        ],
         "roster_ids": [
           3
         ],
@@ -6059,12 +6059,12 @@
         "adds": {
           "12185": 7
         },
-        "consenter_ids": [
-          7
-        ],
         "drops": {
           "1433": 7
         },
+        "consenter_ids": [
+          7
+        ],
         "roster_ids": [
           7
         ],
@@ -6082,12 +6082,12 @@
         "creator": "1265444209784008704",
         "transaction_id": "1436066287431208960",
         "adds": null,
-        "consenter_ids": [
-          7
-        ],
         "drops": {
           "CIN": 7
         },
+        "consenter_ids": [
+          7
+        ],
         "roster_ids": [
           7
         ],
@@ -6105,12 +6105,12 @@
         "creator": "890612043944792064",
         "transaction_id": "1436055829265514496",
         "adds": null,
-        "consenter_ids": [
-          9
-        ],
         "drops": {
           "4039": 9
         },
+        "consenter_ids": [
+          9
+        ],
         "roster_ids": [
           9
         ],
@@ -6135,12 +6135,12 @@
         "adds": {
           "CLE": 5
         },
-        "consenter_ids": [
-          5
-        ],
         "drops": {
           "WAS": 5
         },
+        "consenter_ids": [
+          5
+        ],
         "roster_ids": [
           5
         ],
@@ -6166,10 +6166,10 @@
         "adds": {
           "13297": 2
         },
+        "drops": null,
         "consenter_ids": [
           2
         ],
-        "drops": null,
         "roster_ids": [
           2
         ],
@@ -6194,12 +6194,12 @@
         "adds": {
           "13670": 2
         },
-        "consenter_ids": [
-          2
-        ],
         "drops": {
           "9504": 2
         },
+        "consenter_ids": [
+          2
+        ],
         "roster_ids": [
           2
         ],
@@ -6225,12 +6225,12 @@
         "adds": {
           "12718": 2
         },
-        "consenter_ids": [
-          2
-        ],
         "drops": {
           "11575": 2
         },
+        "consenter_ids": [
+          2
+        ],
         "roster_ids": [
           2
         ],
@@ -6256,10 +6256,10 @@
         "adds": {
           "CLE": 2
         },
+        "drops": null,
         "consenter_ids": [
           2
         ],
-        "drops": null,
         "roster_ids": [
           2
         ],
@@ -6277,12 +6277,12 @@
         "creator": "890612043944792064",
         "transaction_id": "1435859499872190464",
         "adds": null,
-        "consenter_ids": [
-          9
-        ],
         "drops": {
           "8172": 9
         },
+        "consenter_ids": [
+          9
+        ],
         "roster_ids": [
           9
         ],
@@ -6302,10 +6302,10 @@
         "adds": {
           "1373": 3
         },
+        "drops": null,
         "consenter_ids": [
           3
         ],
-        "drops": null,
         "roster_ids": [
           3
         ],
@@ -6323,12 +6323,12 @@
         "creator": "1264778915197505536",
         "transaction_id": "1435673201723084800",
         "adds": null,
-        "consenter_ids": [
-          3
-        ],
         "drops": {
           "5045": 3
         },
+        "consenter_ids": [
+          3
+        ],
         "roster_ids": [
           3
         ],
@@ -6348,12 +6348,12 @@
         "adds": {
           "11792": 8
         },
-        "consenter_ids": [
-          8
-        ],
         "drops": {
           "12185": 8
         },
+        "consenter_ids": [
+          8
+        ],
         "roster_ids": [
           8
         ],
@@ -6378,12 +6378,12 @@
         "adds": {
           "11729": 5
         },
-        "consenter_ids": [
-          5
-        ],
         "drops": {
           "4177": 5
         },
+        "consenter_ids": [
+          5
+        ],
         "roster_ids": [
           5
         ],
@@ -6403,12 +6403,12 @@
         "adds": {
           "9504": 2
         },
-        "consenter_ids": [
-          2
-        ],
         "drops": {
           "6783": 2
         },
+        "consenter_ids": [
+          2
+        ],
         "roster_ids": [
           2
         ],
@@ -6428,10 +6428,10 @@
         "adds": {
           "11603": 9
         },
+        "drops": null,
         "consenter_ids": [
           9
         ],
-        "drops": null,
         "roster_ids": [
           9
         ],
@@ -6451,12 +6451,12 @@
         "adds": {
           "SEA": 3
         },
-        "consenter_ids": [
-          3
-        ],
         "drops": {
           "11648": 3
         },
+        "consenter_ids": [
+          3
+        ],
         "roster_ids": [
           3
         ],
@@ -6474,12 +6474,12 @@
         "creator": "1155579787705110528",
         "transaction_id": "1435344852278599680",
         "adds": null,
-        "consenter_ids": [
-          6
-        ],
         "drops": {
           "CLE": 6
         },
+        "consenter_ids": [
+          6
+        ],
         "roster_ids": [
           6
         ],
@@ -6497,12 +6497,12 @@
         "creator": "872912569105625088",
         "transaction_id": "1435072274007855104",
         "adds": null,
-        "consenter_ids": [
-          1
-        ],
         "drops": {
           "12471": 1
         },
+        "consenter_ids": [
+          1
+        ],
         "roster_ids": [
           1
         ],
@@ -6522,10 +6522,10 @@
         "adds": {
           "12494": 1
         },
+        "drops": null,
         "consenter_ids": [
           1
         ],
-        "drops": null,
         "roster_ids": [
           1
         ],
@@ -6543,12 +6543,12 @@
         "creator": "872912569105625088",
         "transaction_id": "1435071670007132160",
         "adds": null,
-        "consenter_ids": [
-          1
-        ],
         "drops": {
           "13347": 1
         },
+        "consenter_ids": [
+          1
+        ],
         "roster_ids": [
           1
         ],
@@ -6568,10 +6568,10 @@
         "adds": {
           "8135": 7
         },
+        "drops": null,
         "consenter_ids": [
           7
         ],
-        "drops": null,
         "roster_ids": [
           7
         ],
@@ -6591,12 +6591,12 @@
         "adds": {
           "6130": 3
         },
-        "consenter_ids": [
-          3
-        ],
         "drops": {
           "8154": 3
         },
+        "consenter_ids": [
+          3
+        ],
         "roster_ids": [
           3
         ],
@@ -6621,10 +6621,10 @@
         "adds": {
           "11577": 9
         },
+        "drops": null,
         "consenter_ids": [
           9
         ],
-        "drops": null,
         "roster_ids": [
           9
         ],
@@ -6642,12 +6642,12 @@
         "creator": "890612043944792064",
         "transaction_id": "1434661958447030272",
         "adds": null,
-        "consenter_ids": [
-          9
-        ],
         "drops": {
           "12540": 9
         },
+        "consenter_ids": [
+          9
+        ],
         "roster_ids": [
           9
         ],
@@ -6667,12 +6667,12 @@
         "adds": {
           "11648": 3
         },
-        "consenter_ids": [
-          3
-        ],
         "drops": {
           "1373": 3
         },
+        "consenter_ids": [
+          3
+        ],
         "roster_ids": [
           3
         ],
@@ -6692,12 +6692,12 @@
         "adds": {
           "5045": 3
         },
-        "consenter_ids": [
-          3
-        ],
         "drops": {
           "8135": 3
         },
+        "consenter_ids": [
+          3
+        ],
         "roster_ids": [
           3
         ],
@@ -6717,12 +6717,12 @@
         "adds": {
           "9506": 9
         },
-        "consenter_ids": [
-          9
-        ],
         "drops": {
           "6039": 9
         },
+        "consenter_ids": [
+          9
+        ],
         "roster_ids": [
           9
         ],
@@ -6747,12 +6747,12 @@
         "adds": {
           "6783": 2
         },
-        "consenter_ids": [
-          2
-        ],
         "drops": {
           "12718": 2
         },
+        "consenter_ids": [
+          2
+        ],
         "roster_ids": [
           2
         ],
@@ -6772,12 +6772,12 @@
         "adds": {
           "11575": 2
         },
-        "consenter_ids": [
-          2
-        ],
         "drops": {
           "11577": 2
         },
+        "consenter_ids": [
+          2
+        ],
         "roster_ids": [
           2
         ],
@@ -6797,12 +6797,12 @@
         "adds": {
           "8135": 3
         },
-        "consenter_ids": [
-          3
-        ],
         "drops": {
           "6783": 3
         },
+        "consenter_ids": [
+          3
+        ],
         "roster_ids": [
           3
         ],
@@ -6822,12 +6822,12 @@
         "adds": {
           "8154": 3
         },
-        "consenter_ids": [
-          3
-        ],
         "drops": {
           "10218": 3
         },
+        "consenter_ids": [
+          3
+        ],
         "roster_ids": [
           3
         ],
@@ -6852,10 +6852,10 @@
         "adds": {
           "11565": 9
         },
+        "drops": null,
         "consenter_ids": [
           9
         ],
-        "drops": null,
         "roster_ids": [
           9
         ],
@@ -6875,10 +6875,10 @@
         "adds": {
           "10226": 1
         },
+        "drops": null,
         "consenter_ids": [
           1
         ],
-        "drops": null,
         "roster_ids": [
           1
         ],
@@ -6903,12 +6903,12 @@
         "adds": {
           "11783": 8
         },
-        "consenter_ids": [
-          8
-        ],
         "drops": {
           "SEA": 8
         },
+        "consenter_ids": [
+          8
+        ],
         "roster_ids": [
           8
         ],
@@ -6928,10 +6928,10 @@
         "adds": {
           "DET": 5
         },
+        "drops": null,
         "consenter_ids": [
           5
         ],
-        "drops": null,
         "roster_ids": [
           5
         ],
@@ -6951,10 +6951,10 @@
         "adds": {
           "CLE": 6
         },
+        "drops": null,
         "consenter_ids": [
           6
         ],
-        "drops": null,
         "roster_ids": [
           6
         ],
@@ -6972,12 +6972,12 @@
         "creator": "1155579787705110528",
         "transaction_id": "1433867559630811136",
         "adds": null,
-        "consenter_ids": [
-          6
-        ],
         "drops": {
           "11610": 6
         },
+        "consenter_ids": [
+          6
+        ],
         "roster_ids": [
           6
         ],
@@ -6997,10 +6997,10 @@
         "adds": {
           "6783": 3
         },
+        "drops": null,
         "consenter_ids": [
           3
         ],
-        "drops": null,
         "roster_ids": [
           3
         ],
@@ -7025,10 +7025,10 @@
         "adds": {
           "11565": 3
         },
+        "drops": null,
         "consenter_ids": [
           3
         ],
-        "drops": null,
         "roster_ids": [
           3
         ],
@@ -7048,12 +7048,12 @@
         "adds": {
           "13282": 2
         },
-        "consenter_ids": [
-          2
-        ],
         "drops": {
           "13264": 2
         },
+        "consenter_ids": [
+          2
+        ],
         "roster_ids": [
           2
         ],
@@ -7071,12 +7071,12 @@
         "creator": "890612043944792064",
         "transaction_id": "1433836299868995584",
         "adds": null,
-        "consenter_ids": [
-          9
-        ],
         "drops": {
           "11630": 9
         },
+        "consenter_ids": [
+          9
+        ],
         "roster_ids": [
           9
         ],
@@ -8329,7 +8329,179 @@
         "waiver_budget": []
       }
     ],
-    "15": []
+    "15": [
+      {
+        "status": "complete",
+        "type": "free_agent",
+        "metadata": null,
+        "created": 1797453015521,
+        "settings": null,
+        "leg": 15,
+        "draft_picks": [],
+        "creator": "1126265615670505472",
+        "transaction_id": "1439025882600591360",
+        "adds": {
+          "NYJ": 5
+        },
+        "drops": {
+          "11729": 5
+        },
+        "consenter_ids": [
+          5
+        ],
+        "roster_ids": [
+          5
+        ],
+        "status_updated": 1797453015521,
+        "waiver_budget": []
+      },
+      {
+        "status": "complete",
+        "type": "free_agent",
+        "metadata": null,
+        "created": 1797452532665,
+        "settings": null,
+        "leg": 15,
+        "draft_picks": [],
+        "creator": "735298292942041088",
+        "transaction_id": "1439023857355735040",
+        "adds": {
+          "13273": 2
+        },
+        "drops": {
+          "12520": 2
+        },
+        "consenter_ids": [
+          2
+        ],
+        "roster_ids": [
+          2
+        ],
+        "status_updated": 1797452532665,
+        "waiver_budget": []
+      },
+      {
+        "status": "complete",
+        "type": "free_agent",
+        "metadata": null,
+        "created": 1797451296842,
+        "settings": null,
+        "leg": 15,
+        "draft_picks": [],
+        "creator": "1264778915197505536",
+        "transaction_id": "1439018673938386944",
+        "adds": {
+          "11648": 3
+        },
+        "drops": {
+          "1373": 3
+        },
+        "consenter_ids": [
+          3
+        ],
+        "roster_ids": [
+          3
+        ],
+        "status_updated": 1797451296842,
+        "waiver_budget": []
+      },
+      {
+        "status": "complete",
+        "type": "free_agent",
+        "metadata": null,
+        "created": 1797447157573,
+        "settings": null,
+        "leg": 15,
+        "draft_picks": [],
+        "creator": "1264778915197505536",
+        "transaction_id": "1439001312585867264",
+        "adds": {
+          "11579": 3
+        },
+        "drops": {
+          "7694": 3
+        },
+        "consenter_ids": [
+          3
+        ],
+        "roster_ids": [
+          3
+        ],
+        "status_updated": 1797447157573,
+        "waiver_budget": []
+      },
+      {
+        "status": "complete",
+        "type": "free_agent",
+        "metadata": null,
+        "created": 1797426077564,
+        "settings": null,
+        "leg": 15,
+        "draft_picks": [],
+        "creator": "890612043944792064",
+        "transaction_id": "1438912896619773952",
+        "adds": {
+          "1166": 9
+        },
+        "drops": null,
+        "consenter_ids": [
+          9
+        ],
+        "roster_ids": [
+          9
+        ],
+        "status_updated": 1797426077564,
+        "waiver_budget": []
+      },
+      {
+        "status": "complete",
+        "type": "free_agent",
+        "metadata": null,
+        "created": 1797426072894,
+        "settings": null,
+        "leg": 15,
+        "draft_picks": [],
+        "creator": "890612043944792064",
+        "transaction_id": "1438912877028204544",
+        "adds": null,
+        "drops": {
+          "11603": 9
+        },
+        "consenter_ids": [
+          9
+        ],
+        "roster_ids": [
+          9
+        ],
+        "status_updated": 1797426072894,
+        "waiver_budget": []
+      },
+      {
+        "status": "complete",
+        "type": "free_agent",
+        "metadata": null,
+        "created": 1797424646444,
+        "settings": null,
+        "leg": 15,
+        "draft_picks": [],
+        "creator": "890612043944792064",
+        "transaction_id": "1438906894063267840",
+        "adds": {
+          "WAS": 9
+        },
+        "drops": {
+          "PHI": 9
+        },
+        "consenter_ids": [
+          9
+        ],
+        "roster_ids": [
+          9
+        ],
+        "status_updated": 1797424646444,
+        "waiver_budget": []
+      }
+    ]
   },
   "traded_picks": [
     {
@@ -8720,6 +8892,17 @@
       "depth_chart_position": "RB"
     },
     {
+      "player_id": "11603",
+      "name": "AJ Barner",
+      "position": "TE",
+      "team": "SEA",
+      "status": "Active",
+      "injury_status": null,
+      "search_rank": 126,
+      "years_exp": 2,
+      "depth_chart_position": "TE"
+    },
+    {
       "player_id": "4033",
       "name": "David Njoku",
       "position": "TE",
@@ -8816,7 +8999,7 @@
       "injury_status": "Questionable",
       "search_rank": 164,
       "years_exp": 3,
-      "depth_chart_position": "RWR"
+      "depth_chart_position": "LWR"
     },
     {
       "player_id": "11575",
@@ -8907,15 +9090,15 @@
       "depth_chart_position": "SWR"
     },
     {
-      "player_id": "11579",
-      "name": "Audric Estime",
+      "player_id": "12457",
+      "name": "Jaydon Blue",
       "position": "RB",
       "team": "NO",
       "status": "Active",
       "injury_status": null,
-      "search_rank": 190,
-      "years_exp": 2,
-      "depth_chart_position": "RB"
+      "search_rank": 189,
+      "years_exp": 1,
+      "depth_chart_position": null
     },
     {
       "player_id": "9494",
@@ -8993,6 +9176,17 @@
       "search_rank": 206,
       "years_exp": 2,
       "depth_chart_position": "LWR"
+    },
+    {
+      "player_id": "1373",
+      "name": "Geno Smith",
+      "position": "QB",
+      "team": "NYJ",
+      "status": "Active",
+      "injury_status": null,
+      "search_rank": 210,
+      "years_exp": 13,
+      "depth_chart_position": "QB"
     },
     {
       "player_id": "13278",
@@ -9127,17 +9321,6 @@
       "depth_chart_position": null
     },
     {
-      "player_id": "1166",
-      "name": "Kirk Cousins",
-      "position": "QB",
-      "team": "MIN",
-      "status": "Active",
-      "injury_status": null,
-      "search_rank": 260,
-      "years_exp": 14,
-      "depth_chart_position": "QB"
-    },
-    {
       "player_id": "11186",
       "name": "Carlos Washington Jr.",
       "position": "RB",
@@ -9235,17 +9418,6 @@
       "search_rank": 303,
       "years_exp": 2,
       "depth_chart_position": "TE"
-    },
-    {
-      "player_id": "6012",
-      "name": "Travis Homer",
-      "position": "RB",
-      "team": "PIT",
-      "status": "Active",
-      "injury_status": "Questionable",
-      "search_rank": 316,
-      "years_exp": 7,
-      "depth_chart_position": "RB"
     },
     {
       "player_id": "6136",
@@ -9688,6 +9860,17 @@
       "depth_chart_position": "RWR"
     },
     {
+      "player_id": "11210",
+      "name": "Malik Heath",
+      "position": "WR",
+      "team": "WAS",
+      "status": "Active",
+      "injury_status": null,
+      "search_rank": 419,
+      "years_exp": 3,
+      "depth_chart_position": null
+    },
+    {
       "player_id": "7812",
       "name": "Simi Fehoko",
       "position": "WR",
@@ -9971,7 +10154,7 @@
       "injury_status": null,
       "search_rank": 485,
       "years_exp": 2,
-      "depth_chart_position": null
+      "depth_chart_position": "TE"
     },
     {
       "player_id": "13420",
@@ -10280,17 +10463,6 @@
       "search_rank": 506,
       "years_exp": 1,
       "depth_chart_position": "RB"
-    },
-    {
-      "player_id": "2307",
-      "name": "Marcus Mariota",
-      "position": "QB",
-      "team": "WAS",
-      "status": "Active",
-      "injury_status": null,
-      "search_rank": 508,
-      "years_exp": 11,
-      "depth_chart_position": "QB"
     }
   ],
   "free_agents_by_position": {
@@ -10340,6 +10512,17 @@
         "depth_chart_position": "QB"
       },
       {
+        "player_id": "1373",
+        "name": "Geno Smith",
+        "position": "QB",
+        "team": "NYJ",
+        "status": "Active",
+        "injury_status": null,
+        "search_rank": 210,
+        "years_exp": 13,
+        "depth_chart_position": "QB"
+      },
+      {
         "player_id": "12688",
         "name": "Cam Miller",
         "position": "QB",
@@ -10349,17 +10532,6 @@
         "search_rank": 241,
         "years_exp": 1,
         "depth_chart_position": null
-      },
-      {
-        "player_id": "1166",
-        "name": "Kirk Cousins",
-        "position": "QB",
-        "team": "MIN",
-        "status": "Active",
-        "injury_status": null,
-        "search_rank": 260,
-        "years_exp": 14,
-        "depth_chart_position": "QB"
       },
       {
         "player_id": "11851",
@@ -10514,17 +10686,6 @@
         "search_rank": 499,
         "years_exp": 1,
         "depth_chart_position": "QB"
-      },
-      {
-        "player_id": "2307",
-        "name": "Marcus Mariota",
-        "position": "QB",
-        "team": "WAS",
-        "status": "Active",
-        "injury_status": null,
-        "search_rank": 508,
-        "years_exp": 11,
-        "depth_chart_position": "QB"
       }
     ],
     "RB": [
@@ -10573,15 +10734,15 @@
         "depth_chart_position": null
       },
       {
-        "player_id": "11579",
-        "name": "Audric Estime",
+        "player_id": "12457",
+        "name": "Jaydon Blue",
         "position": "RB",
         "team": "NO",
         "status": "Active",
         "injury_status": null,
-        "search_rank": 190,
-        "years_exp": 2,
-        "depth_chart_position": "RB"
+        "search_rank": 189,
+        "years_exp": 1,
+        "depth_chart_position": null
       },
       {
         "player_id": "12467",
@@ -10604,17 +10765,6 @@
         "search_rank": 270,
         "years_exp": 3,
         "depth_chart_position": null
-      },
-      {
-        "player_id": "6012",
-        "name": "Travis Homer",
-        "position": "RB",
-        "team": "PIT",
-        "status": "Active",
-        "injury_status": "Questionable",
-        "search_rank": 316,
-        "years_exp": 7,
-        "depth_chart_position": "RB"
       },
       {
         "player_id": "3309",
@@ -10792,7 +10942,7 @@
         "injury_status": "Questionable",
         "search_rank": 164,
         "years_exp": 3,
-        "depth_chart_position": "RWR"
+        "depth_chart_position": "LWR"
       },
       {
         "player_id": "8180",
@@ -11147,6 +11297,17 @@
         "depth_chart_position": "RWR"
       },
       {
+        "player_id": "11210",
+        "name": "Malik Heath",
+        "position": "WR",
+        "team": "WAS",
+        "status": "Active",
+        "injury_status": null,
+        "search_rank": 419,
+        "years_exp": 3,
+        "depth_chart_position": null
+      },
+      {
         "player_id": "7812",
         "name": "Simi Fehoko",
         "position": "WR",
@@ -11189,17 +11350,6 @@
         "search_rank": 445,
         "years_exp": 4,
         "depth_chart_position": "SWR"
-      },
-      {
-        "player_id": "2078",
-        "name": "Odell Beckham Jr.",
-        "position": "WR",
-        "team": "MIN",
-        "status": "Active",
-        "injury_status": null,
-        "search_rank": 447,
-        "years_exp": 12,
-        "depth_chart_position": null
       }
     ],
     "TE": [
@@ -11256,6 +11406,17 @@
         "injury_status": null,
         "search_rank": 104,
         "years_exp": 3,
+        "depth_chart_position": "TE"
+      },
+      {
+        "player_id": "11603",
+        "name": "AJ Barner",
+        "position": "TE",
+        "team": "SEA",
+        "status": "Active",
+        "injury_status": null,
+        "search_rank": 126,
+        "years_exp": 2,
         "depth_chart_position": "TE"
       },
       {
@@ -11629,17 +11790,6 @@
         "status": "Active",
         "injury_status": null,
         "search_rank": 453,
-        "years_exp": 5,
-        "depth_chart_position": "TE"
-      },
-      {
-        "player_id": "7568",
-        "name": "Brevin Jordan",
-        "position": "TE",
-        "team": "HOU",
-        "status": "Active",
-        "injury_status": null,
-        "search_rank": 454,
         "years_exp": 5,
         "depth_chart_position": "TE"
       }
