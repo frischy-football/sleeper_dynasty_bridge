@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-18T18:50:40.798599+00:00",
+  "generated_at_utc": "2026-12-18T22:43:18.311086+00:00",
   "league_id": "1328462469961613312",
   "sleeper_username": "mfrisch15",
   "my_user_id": "1265708049574670336",
@@ -303,7 +303,7 @@
           "position": "TE",
           "team": "CLE",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 63,
           "years_exp": 1,
           "is_starter": true,
@@ -572,7 +572,7 @@
           "position": "TE",
           "team": "LV",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 19,
           "years_exp": 2,
           "is_starter": true,
@@ -1052,9 +1052,9 @@
           "injury_status": null,
           "search_rank": 151,
           "years_exp": 0,
-          "is_starter": true,
+          "is_starter": false,
           "is_reserve": false,
-          "is_taxi": false
+          "is_taxi": true
         },
         {
           "player_id": "13296",
@@ -1065,9 +1065,9 @@
           "injury_status": null,
           "search_rank": 199,
           "years_exp": 0,
-          "is_starter": false,
+          "is_starter": true,
           "is_reserve": false,
-          "is_taxi": true
+          "is_taxi": false
         },
         {
           "player_id": "13305",
@@ -1808,7 +1808,7 @@
           "position": "TE",
           "team": "HOU",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "search_rank": 663,
           "years_exp": 0,
           "is_starter": false,
@@ -1886,7 +1886,7 @@
           "position": "RB",
           "team": "DET",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "search_rank": 151,
           "years_exp": 4,
           "is_starter": false,
@@ -1899,7 +1899,7 @@
           "position": "RB",
           "team": "DET",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 1,
           "years_exp": 3,
           "is_starter": true,
@@ -2311,7 +2311,7 @@
           "position": "WR",
           "team": "HOU",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 187,
           "years_exp": 3,
           "is_starter": false,
@@ -2424,7 +2424,7 @@
           "position": "RB",
           "team": "JAX",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 44,
           "years_exp": 1,
           "is_starter": true,
@@ -2528,7 +2528,7 @@
           "position": "RB",
           "team": "NO",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 119,
           "years_exp": 9,
           "is_starter": false,
@@ -2580,7 +2580,7 @@
           "position": "RB",
           "team": "GB",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 20,
           "years_exp": 7,
           "is_starter": true,
@@ -2619,7 +2619,7 @@
           "position": "WR",
           "team": "WAS",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 177,
           "years_exp": 6,
           "is_starter": false,
@@ -3057,7 +3057,7 @@
           "position": "WR",
           "team": "BAL",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 40,
           "years_exp": 3,
           "is_starter": true,
@@ -3105,7 +3105,7 @@
           "position": "WR",
           "team": "HOU",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 679,
           "years_exp": 3,
           "is_starter": true,
@@ -3976,7 +3976,7 @@
         "12481",
         "8167",
         "8148",
-        "13276",
+        "13296",
         "8130",
         "13317",
         "7042",
@@ -9114,7 +9114,7 @@
       "position": "WR",
       "team": "LV",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 171,
       "years_exp": 4,
       "depth_chart_position": "LWR"
@@ -9169,7 +9169,7 @@
       "position": "WR",
       "team": "ATL",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 185,
       "years_exp": 0,
       "depth_chart_position": "SWR"
@@ -9202,7 +9202,7 @@
       "position": "WR",
       "team": "NYG",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "search_rank": 194,
       "years_exp": 6,
       "depth_chart_position": "SWR"
@@ -9312,7 +9312,7 @@
       "position": "TE",
       "team": "MIA",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 230,
       "years_exp": 4,
       "depth_chart_position": "TE"
@@ -9678,7 +9678,7 @@
       "injury_status": null,
       "search_rank": 361,
       "years_exp": 1,
-      "depth_chart_position": "RWR"
+      "depth_chart_position": null
     },
     {
       "player_id": "13289",
@@ -10500,7 +10500,7 @@
       "position": "WR",
       "team": "ATL",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 503,
       "years_exp": 1,
       "depth_chart_position": "RWR"
@@ -11057,7 +11057,7 @@
         "position": "WR",
         "team": "LV",
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "search_rank": 171,
         "years_exp": 4,
         "depth_chart_position": "LWR"
@@ -11090,7 +11090,7 @@
         "position": "WR",
         "team": "ATL",
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "search_rank": 185,
         "years_exp": 0,
         "depth_chart_position": "SWR"
@@ -11112,7 +11112,7 @@
         "position": "WR",
         "team": "NYG",
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "search_rank": 194,
         "years_exp": 6,
         "depth_chart_position": "SWR"
@@ -11313,7 +11313,7 @@
         "injury_status": null,
         "search_rank": 361,
         "years_exp": 1,
-        "depth_chart_position": "RWR"
+        "depth_chart_position": null
       },
       {
         "player_id": "13343",
@@ -11598,7 +11598,7 @@
         "position": "TE",
         "team": "MIA",
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "search_rank": 230,
         "years_exp": 4,
         "depth_chart_position": "TE"
