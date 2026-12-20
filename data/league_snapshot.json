@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-20T00:52:58.659825+00:00",
+  "generated_at_utc": "2026-12-20T06:13:13.164311+00:00",
   "league_id": "1328462469961613312",
   "sleeper_username": "mfrisch15",
   "my_user_id": "1265708049574670336",
@@ -332,7 +332,7 @@
           "injury_status": "IR",
           "search_rank": 15,
           "years_exp": 0,
-          "is_starter": true,
+          "is_starter": false,
           "is_reserve": false,
           "is_taxi": false
         },
@@ -488,7 +488,7 @@
           "injury_status": null,
           "search_rank": 155,
           "years_exp": 3,
-          "is_starter": false,
+          "is_starter": true,
           "is_reserve": false,
           "is_taxi": false
         },
@@ -1967,7 +1967,7 @@
           "injury_status": null,
           "search_rank": null,
           "years_exp": null,
-          "is_starter": true,
+          "is_starter": false,
           "is_reserve": false,
           "is_taxi": false
         },
@@ -1993,7 +1993,7 @@
           "injury_status": null,
           "search_rank": null,
           "years_exp": null,
-          "is_starter": false,
+          "is_starter": true,
           "is_reserve": false,
           "is_taxi": false
         }
@@ -2865,7 +2865,7 @@
           "injury_status": null,
           "search_rank": 95,
           "years_exp": 1,
-          "is_starter": false,
+          "is_starter": true,
           "is_reserve": false,
           "is_taxi": false
         },
@@ -2982,7 +2982,7 @@
           "injury_status": null,
           "search_rank": 89,
           "years_exp": 4,
-          "is_starter": true,
+          "is_starter": false,
           "is_reserve": false,
           "is_taxi": false
         },
@@ -3763,7 +3763,7 @@
   ],
   "matchups_current_week": [
     {
-      "points": 0.0,
+      "points": 61.84,
       "players": [
         "11560",
         "11581",
@@ -3798,7 +3798,7 @@
       "starters": [
         "11560",
         "9509",
-        "13287",
+        "9506",
         "12501",
         "11646",
         "4983",
@@ -3808,19 +3808,19 @@
         "KC"
       ],
       "starters_points": [
+        32.54,
         0.0,
         0.0,
         0.0,
         0.0,
-        0.0,
-        0.0,
+        29.3,
         0.0,
         0.0,
         0.0,
         0.0
       ],
       "players_points": {
-        "11560": 0.0,
+        "11560": 32.54,
         "11581": 0.0,
         "11646": 0.0,
         "12483": 0.0,
@@ -3832,15 +3832,15 @@
         "12529": 0.0,
         "13287": 0.0,
         "13293": 0.0,
-        "13349": 6.1,
+        "13349": 7.8,
         "13417": 0.0,
         "3214": 0.0,
-        "4943": 16.84,
-        "4983": 0.0,
+        "4943": 16.74,
+        "4983": 29.3,
         "5846": 0.0,
         "5859": 0.0,
         "6083": 0.0,
-        "8134": 0.0,
+        "8134": 25.0,
         "8136": 0.0,
         "9506": 0.0,
         "9509": 0.0,
@@ -3849,7 +3849,7 @@
       }
     },
     {
-      "points": 15.6,
+      "points": 48.3,
       "players": [
         "11564",
         "11604",
@@ -3896,11 +3896,11 @@
       ],
       "starters_points": [
         0.0,
-        0.0,
+        11.5,
         0.0,
         0.0,
         15.6,
-        0.0,
+        21.2,
         0.0,
         0.0,
         0.0,
@@ -3911,14 +3911,14 @@
         "11604": 0.0,
         "12472": 0.0,
         "12514": 0.0,
-        "12519": 0.0,
+        "12519": 21.2,
         "12524": 0.0,
-        "12534": 0.0,
+        "12534": 12.9,
         "12718": 0.0,
         "12787": 0.0,
         "13297": 0.0,
-        "13322": 0.0,
-        "13411": 0.0,
+        "13322": 5.2,
+        "13411": 1.6,
         "13670": 0.0,
         "13968": 0.0,
         "1479": 3.3,
@@ -3927,7 +3927,7 @@
         "6797": 22.44,
         "7694": 0.0,
         "8131": 0.0,
-        "8138": 0.0,
+        "8138": 11.5,
         "8151": 0.0,
         "8408": 0.0,
         "9486": 0.0,
@@ -3937,7 +3937,7 @@
       }
     },
     {
-      "points": 5.0,
+      "points": 15.0,
       "players": [
         "11579",
         "11648",
@@ -3991,8 +3991,8 @@
         0.0,
         0.0,
         0.0,
-        0.0,
-        5.0
+        8.0,
+        7.0
       ],
       "players_points": {
         "11579": 0.0,
@@ -4013,7 +4013,7 @@
         "4018": 0.0,
         "4881": 0.0,
         "5927": 0.0,
-        "7042": 0.0,
+        "7042": 8.0,
         "7567": 0.0,
         "8130": 0.0,
         "8148": 0.0,
@@ -4021,7 +4021,7 @@
         "8161": 0.0,
         "8167": 0.0,
         "9493": 0.0,
-        "SEA": 5.0
+        "SEA": 7.0
       }
     },
     {
@@ -4103,7 +4103,7 @@
         "4199": 0.0,
         "5967": 0.0,
         "5995": 0.0,
-        "6790": 0.0,
+        "6790": 16.5,
         "6904": 0.0,
         "7547": 0.0,
         "8111": 0.0,
@@ -4156,7 +4156,7 @@
         "1466",
         "13298",
         "11786",
-        "CLE"
+        "NYJ"
       ],
       "starters_points": [
         0.0,
@@ -4410,7 +4410,7 @@
         "11635",
         "9997",
         "7553",
-        "8132",
+        "12533",
         "11792",
         "SF"
       ],
@@ -4457,7 +4457,7 @@
       }
     },
     {
-      "points": 19.9,
+      "points": 21.5,
       "players": [
         "10218",
         "10232",
@@ -4508,7 +4508,7 @@
         0.0,
         0.0,
         19.9,
-        0.0,
+        1.6,
         0.0,
         0.0,
         0.0
@@ -4516,7 +4516,7 @@
       "players_points": {
         "10218": 0.0,
         "10232": 0.0,
-        "10236": 0.0,
+        "10236": 1.6,
         "11565": 0.0,
         "11625": 0.0,
         "11643": 0.0,
@@ -4543,7 +4543,7 @@
       }
     },
     {
-      "points": 0.0,
+      "points": 53.74,
       "players": [
         "11435",
         "11539",
@@ -4585,28 +4585,28 @@
         "BUF"
       ],
       "starters_points": [
+        33.54,
+        0.0,
+        0.0,
+        15.2,
         0.0,
         0.0,
         0.0,
         0.0,
         0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0
+        5.0
       ],
       "players_points": {
         "11435": 11.6,
         "11539": 0.0,
         "11563": 0.0,
-        "11620": 0.0,
+        "11620": 15.2,
         "11647": 0.0,
         "13281": 0.0,
         "13345": 0.0,
         "13414": 9.1,
         "4950": 0.0,
-        "4984": 0.0,
+        "4984": 33.54,
         "6804": 0.0,
         "6806": 0.0,
         "7594": 0.0,
@@ -4618,8 +4618,8 @@
         "9484": 0.0,
         "9511": 1.9,
         "9756": 0.0,
-        "BUF": 0.0,
-        "CHI": 0.0
+        "BUF": 5.0,
+        "CHI": 5.0
       }
     }
   ],
@@ -9080,7 +9080,7 @@
       "injury_status": null,
       "search_rank": 132,
       "years_exp": 7,
-      "depth_chart_position": null
+      "depth_chart_position": "QB"
     },
     {
       "player_id": "6865",
@@ -9509,7 +9509,7 @@
       "injury_status": null,
       "search_rank": 278,
       "years_exp": 2,
-      "depth_chart_position": null
+      "depth_chart_position": "QB"
     },
     {
       "player_id": "12475",
@@ -9707,7 +9707,7 @@
       "injury_status": null,
       "search_rank": 353,
       "years_exp": 8,
-      "depth_chart_position": null
+      "depth_chart_position": "SWR"
     },
     {
       "player_id": "13122",
@@ -9872,7 +9872,7 @@
       "injury_status": null,
       "search_rank": 395,
       "years_exp": 4,
-      "depth_chart_position": null
+      "depth_chart_position": "LWR"
     },
     {
       "player_id": "4993",
@@ -9894,7 +9894,7 @@
       "injury_status": null,
       "search_rank": 397,
       "years_exp": 6,
-      "depth_chart_position": null
+      "depth_chart_position": "RWR"
     },
     {
       "player_id": "13303",
@@ -9960,7 +9960,7 @@
       "injury_status": null,
       "search_rank": 408,
       "years_exp": 0,
-      "depth_chart_position": null
+      "depth_chart_position": "RWR"
     },
     {
       "player_id": "13210",
@@ -9971,7 +9971,7 @@
       "injury_status": null,
       "search_rank": 409,
       "years_exp": 1,
-      "depth_chart_position": null
+      "depth_chart_position": "TE"
     },
     {
       "player_id": "13431",
@@ -10389,7 +10389,7 @@
       "injury_status": null,
       "search_rank": 491,
       "years_exp": 2,
-      "depth_chart_position": null
+      "depth_chart_position": "RB"
     },
     {
       "player_id": "7842",
@@ -10656,7 +10656,7 @@
         "injury_status": null,
         "search_rank": 132,
         "years_exp": 7,
-        "depth_chart_position": null
+        "depth_chart_position": "QB"
       },
       {
         "player_id": "138",
@@ -10711,7 +10711,7 @@
         "injury_status": null,
         "search_rank": 278,
         "years_exp": 2,
-        "depth_chart_position": null
+        "depth_chart_position": "QB"
       },
       {
         "player_id": "6136",
@@ -11054,7 +11054,7 @@
         "injury_status": null,
         "search_rank": 491,
         "years_exp": 2,
-        "depth_chart_position": null
+        "depth_chart_position": "RB"
       },
       {
         "player_id": "13348",
@@ -11386,7 +11386,7 @@
         "injury_status": null,
         "search_rank": 353,
         "years_exp": 8,
-        "depth_chart_position": null
+        "depth_chart_position": "SWR"
       },
       {
         "player_id": "12803",
@@ -11430,7 +11430,7 @@
         "injury_status": null,
         "search_rank": 395,
         "years_exp": 4,
-        "depth_chart_position": null
+        "depth_chart_position": "LWR"
       },
       {
         "player_id": "7066",
@@ -11441,7 +11441,7 @@
         "injury_status": null,
         "search_rank": 397,
         "years_exp": 6,
-        "depth_chart_position": null
+        "depth_chart_position": "RWR"
       },
       {
         "player_id": "6154",
@@ -11474,7 +11474,7 @@
         "injury_status": null,
         "search_rank": 408,
         "years_exp": 0,
-        "depth_chart_position": null
+        "depth_chart_position": "RWR"
       },
       {
         "player_id": "13011",
@@ -11916,7 +11916,7 @@
         "injury_status": null,
         "search_rank": 409,
         "years_exp": 1,
-        "depth_chart_position": null
+        "depth_chart_position": "TE"
       },
       {
         "player_id": "13431",
