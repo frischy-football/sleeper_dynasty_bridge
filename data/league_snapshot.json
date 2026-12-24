@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-23T21:54:35.364931+00:00",
+  "generated_at_utc": "2026-12-24T02:31:44.252512+00:00",
   "league_id": "1328462469961613312",
   "sleeper_username": "mfrisch15",
   "my_user_id": "1265708049574670336",
@@ -238,7 +238,7 @@
           "position": "WR",
           "team": "LV",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 208,
           "years_exp": 1,
           "is_starter": false,
@@ -572,7 +572,7 @@
           "position": "TE",
           "team": "LV",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 19,
           "years_exp": 2,
           "is_starter": true,
@@ -1013,7 +1013,7 @@
           "injury_status": "Questionable",
           "search_rank": 45,
           "years_exp": 1,
-          "is_starter": false,
+          "is_starter": true,
           "is_reserve": false,
           "is_taxi": false
         },
@@ -1104,7 +1104,7 @@
           "injury_status": null,
           "search_rank": 153,
           "years_exp": 0,
-          "is_starter": true,
+          "is_starter": false,
           "is_reserve": false,
           "is_taxi": false
         },
@@ -1373,7 +1373,7 @@
           "injury_status": null,
           "search_rank": 185,
           "years_exp": 1,
-          "is_starter": false,
+          "is_starter": true,
           "is_reserve": false,
           "is_taxi": false
         },
@@ -1451,7 +1451,7 @@
           "injury_status": "IR",
           "search_rank": 46,
           "years_exp": 12,
-          "is_starter": true,
+          "is_starter": false,
           "is_reserve": false,
           "is_taxi": false
         },
@@ -1694,7 +1694,7 @@
           "injury_status": "Doubtful",
           "search_rank": 32,
           "years_exp": 2,
-          "is_starter": true,
+          "is_starter": false,
           "is_reserve": false,
           "is_taxi": false
         },
@@ -1808,10 +1808,10 @@
           "position": "WR",
           "team": "CLE",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 111,
           "years_exp": 0,
-          "is_starter": false,
+          "is_starter": true,
           "is_reserve": false,
           "is_taxi": false
         },
@@ -1821,7 +1821,7 @@
           "position": "TE",
           "team": "HOU",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "search_rank": 663,
           "years_exp": 0,
           "is_starter": false,
@@ -2554,7 +2554,7 @@
           "position": "TE",
           "team": "MIN",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 128,
           "years_exp": 7,
           "is_starter": true,
@@ -3478,7 +3478,7 @@
           "position": "RB",
           "team": "LAC",
           "status": "Active",
-          "injury_status": "Doubtful",
+          "injury_status": "Questionable",
           "search_rank": 141,
           "years_exp": 2,
           "is_starter": false,
@@ -3491,7 +3491,7 @@
           "position": "WR",
           "team": "NO",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 62,
           "years_exp": 0,
           "is_starter": false,
@@ -3647,7 +3647,7 @@
           "position": "TE",
           "team": "LV",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 418,
           "years_exp": 3,
           "is_starter": true,
@@ -3939,7 +3939,7 @@
         "8148",
         "13296",
         "8130",
-        "13346",
+        "12512",
         "7042",
         "SEA"
       ],
@@ -4025,7 +4025,7 @@
         "5967",
         "7547",
         "8144",
-        "2133",
+        "12499",
         "10859",
         "6790",
         "3451",
@@ -4113,7 +4113,7 @@
         "12526",
         "8112",
         "1466",
-        "11584",
+        "13298",
         "11786",
         "NYJ"
       ],
@@ -8463,7 +8463,7 @@
       "position": "TE",
       "team": "LAC",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "search_rank": 131,
       "years_exp": 9,
       "depth_chart_position": "TE"
@@ -8793,7 +8793,7 @@
       "position": "TE",
       "team": "PIT",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "search_rank": 230,
       "years_exp": 5,
       "depth_chart_position": "TE"
@@ -8837,7 +8837,7 @@
       "position": "WR",
       "team": "CLE",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "search_rank": 242,
       "years_exp": 2,
       "depth_chart_position": "SWR"
@@ -9247,6 +9247,17 @@
       "injury_status": null,
       "search_rank": 392,
       "years_exp": 3,
+      "depth_chart_position": null
+    },
+    {
+      "player_id": "8500",
+      "name": "John FitzPatrick",
+      "position": "TE",
+      "team": "KC",
+      "status": "Active",
+      "injury_status": null,
+      "search_rank": 392,
+      "years_exp": 4,
       "depth_chart_position": null
     },
     {
@@ -10040,17 +10051,6 @@
       "search_rank": 510,
       "years_exp": 1,
       "depth_chart_position": "RB"
-    },
-    {
-      "player_id": "12389",
-      "name": "Hayden Rucci",
-      "position": "TE",
-      "team": "PHI",
-      "status": "Active",
-      "injury_status": null,
-      "search_rank": 510,
-      "years_exp": 2,
-      "depth_chart_position": null
     }
   ],
   "free_agents_by_position": {
@@ -10703,7 +10703,7 @@
         "position": "WR",
         "team": "CLE",
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "search_rank": 242,
         "years_exp": 2,
         "depth_chart_position": "SWR"
@@ -11035,7 +11035,7 @@
         "position": "TE",
         "team": "LAC",
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "search_rank": 131,
         "years_exp": 9,
         "depth_chart_position": "TE"
@@ -11123,7 +11123,7 @@
         "position": "TE",
         "team": "PIT",
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "search_rank": 230,
         "years_exp": 5,
         "depth_chart_position": "TE"
@@ -11316,6 +11316,17 @@
         "depth_chart_position": null
       },
       {
+        "player_id": "8500",
+        "name": "John FitzPatrick",
+        "position": "TE",
+        "team": "KC",
+        "status": "Active",
+        "injury_status": null,
+        "search_rank": 392,
+        "years_exp": 4,
+        "depth_chart_position": null
+      },
+      {
         "player_id": "4993",
         "name": "Mike Gesicki",
         "position": "TE",
@@ -11423,17 +11434,6 @@
         "injury_status": null,
         "search_rank": 454,
         "years_exp": 0,
-        "depth_chart_position": "TE"
-      },
-      {
-        "player_id": "4066",
-        "name": "Evan Engram",
-        "position": "TE",
-        "team": "DEN",
-        "status": "Active",
-        "injury_status": null,
-        "search_rank": 462,
-        "years_exp": 9,
         "depth_chart_position": "TE"
       }
     ]
