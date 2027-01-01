@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T12:42:11.874876+00:00",
+  "generated_at_utc": "2027-01-01T20:49:46.701124+00:00",
   "league_id": "1328462469961613312",
   "sleeper_username": "mfrisch15",
   "my_user_id": "1265708049574670336",
@@ -130,21 +130,19 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 1.0
     },
-    "last_message_id": "1444625913214951424",
+    "last_message_id": "1444770977014632448",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1798788166863,
+    "last_message_time": 1798822752769,
     "last_pinned_message_id": "1433317393865646080",
     "last_read_id": null,
     "draft_id": "1328462469970038784",
     "previous_league_id": "1264762908156379136",
     "group_id": null,
-    "bracket_id": 1438817424517365760,
-    "bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -168,6 +166,8 @@
       "BN",
       "BN"
     ],
+    "bracket_id": 1438817424517365760,
+    "bracket_overrides_id": null,
     "loser_bracket_id": 1438817424521560064,
     "loser_bracket_overrides_id": null,
     "total_rosters": 10
@@ -407,7 +407,7 @@
           "position": "WR",
           "team": "BUF",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "search_rank": 49,
           "years_exp": 8,
           "is_starter": true,
@@ -549,7 +549,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 200,
-        "waiver_position": 10,
+        "waiver_position": 9,
         "wins": 6
       },
       "players": [
@@ -702,7 +702,7 @@
           "position": "TE",
           "team": "CHI",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "search_rank": 630,
           "years_exp": 0,
           "is_starter": false,
@@ -796,7 +796,7 @@
           "injury_status": null,
           "search_rank": 288,
           "years_exp": 6,
-          "is_starter": false,
+          "is_starter": true,
           "is_reserve": false,
           "is_taxi": false
         },
@@ -922,7 +922,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 200,
-        "waiver_position": 8,
+        "waiver_position": 7,
         "wins": 4
       },
       "players": [
@@ -1088,7 +1088,7 @@
           "position": "RB",
           "team": "LV",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "search_rank": 124,
           "years_exp": 0,
           "is_starter": false,
@@ -1127,7 +1127,7 @@
           "position": "WR",
           "team": "CLE",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 153,
           "years_exp": 0,
           "is_starter": true,
@@ -1295,7 +1295,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 200,
-        "waiver_position": 5,
+        "waiver_position": 4,
         "wins": 10
       },
       "players": [
@@ -1386,7 +1386,7 @@
           "injury_status": null,
           "search_rank": 12,
           "years_exp": 1,
-          "is_starter": false,
+          "is_starter": true,
           "is_reserve": false,
           "is_taxi": false
         },
@@ -1490,7 +1490,7 @@
           "injury_status": "Doubtful",
           "search_rank": 4,
           "years_exp": 9,
-          "is_starter": true,
+          "is_starter": false,
           "is_reserve": false,
           "is_taxi": false
         },
@@ -1668,7 +1668,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 187,
-        "waiver_position": 6,
+        "waiver_position": 5,
         "wins": 7
       },
       "players": [
@@ -1680,6 +1680,19 @@
           "status": "Active",
           "injury_status": null,
           "search_rank": 30,
+          "years_exp": 3,
+          "is_starter": false,
+          "is_reserve": false,
+          "is_taxi": false
+        },
+        {
+          "player_id": "11237",
+          "name": "Jacob Saylors",
+          "position": "RB",
+          "team": "DET",
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 644,
           "years_exp": 3,
           "is_starter": false,
           "is_reserve": false,
@@ -1881,19 +1894,6 @@
           "is_taxi": false
         },
         {
-          "player_id": "4177",
-          "name": "Mack Hollins",
-          "position": "WR",
-          "team": "NE",
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 697,
-          "years_exp": 9,
-          "is_starter": false,
-          "is_reserve": false,
-          "is_taxi": false
-        },
-        {
           "player_id": "5001",
           "name": "Dalton Schultz",
           "position": "TE",
@@ -1912,7 +1912,7 @@
           "position": "WR",
           "team": "ATL",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 19,
           "years_exp": 4,
           "is_starter": true,
@@ -2041,7 +2041,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 200,
-        "waiver_position": 4,
+        "waiver_position": 3,
         "wins": 11
       },
       "players": [
@@ -2298,7 +2298,7 @@
           "position": "TE",
           "team": "PIT",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 230,
           "years_exp": 5,
           "is_starter": false,
@@ -2401,7 +2401,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 200,
-        "waiver_position": 9,
+        "waiver_position": 8,
         "wins": 9
       },
       "players": [
@@ -2645,7 +2645,7 @@
           "position": "WR",
           "team": "DAL",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Doubtful",
           "search_rank": 10,
           "years_exp": 6,
           "is_starter": true,
@@ -2760,8 +2760,8 @@
         "ppts_decimal": 14,
         "ties": 0,
         "total_moves": 0,
-        "waiver_budget_used": 119,
-        "waiver_position": 3,
+        "waiver_budget_used": 123,
+        "waiver_position": 10,
         "wins": 6
       },
       "players": [
@@ -2992,7 +2992,7 @@
           "position": "TE",
           "team": "ATL",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 67,
           "years_exp": 5,
           "is_starter": false,
@@ -3104,15 +3104,15 @@
           "is_taxi": false
         },
         {
-          "player_id": "DET",
-          "name": "Detroit Lions",
+          "player_id": "HOU",
+          "name": "Houston Texans",
           "position": "DEF",
-          "team": "DET",
+          "team": "HOU",
           "status": null,
           "injury_status": null,
           "search_rank": null,
           "years_exp": null,
-          "is_starter": true,
+          "is_starter": false,
           "is_reserve": false,
           "is_taxi": false
         }
@@ -3134,7 +3134,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 200,
-        "waiver_position": 7,
+        "waiver_position": 6,
         "wins": 7
       },
       "players": [
@@ -3287,7 +3287,7 @@
           "position": "WR",
           "team": "TEN",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "search_rank": 61,
           "years_exp": 0,
           "is_starter": true,
@@ -3352,7 +3352,7 @@
           "position": "TE",
           "team": "LAR",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 136,
           "years_exp": 6,
           "is_starter": false,
@@ -3904,7 +3904,7 @@
         "12519",
         "11604",
         "8131",
-        "0",
+        "7042",
         "CIN"
       ],
       "starters_points": [
@@ -4073,7 +4073,7 @@
       "matchup_id": 2,
       "starters": [
         "3163",
-        "4034",
+        "12507",
         "5967",
         "7547",
         "8144",
@@ -4129,6 +4129,7 @@
       "points": 0.0,
       "players": [
         "10229",
+        "11237",
         "11584",
         "11586",
         "11624",
@@ -4144,7 +4145,6 @@
         "13421",
         "1466",
         "3294",
-        "4177",
         "5001",
         "8112",
         "9221",
@@ -4185,6 +4185,7 @@
       ],
       "players_points": {
         "10229": 0.0,
+        "11237": 0.0,
         "11584": 0.0,
         "11586": 0.0,
         "11624": 0.0,
@@ -4200,7 +4201,6 @@
         "13421": 0.0,
         "1466": 0.0,
         "3294": 0.0,
-        "4177": 0.0,
         "5001": 0.0,
         "8112": 0.0,
         "9221": 0.0,
@@ -4414,7 +4414,7 @@
         "9500",
         "9753",
         "9997",
-        "DET"
+        "HOU"
       ],
       "roster_id": 8,
       "custom_points": null,
@@ -4429,7 +4429,7 @@
         "12517",
         "9753",
         "11792",
-        "DET"
+        "0"
       ],
       "starters_points": [
         0.0,
@@ -4470,7 +4470,7 @@
         "9500": 0.0,
         "9753": 0.0,
         "9997": 22.9,
-        "DET": 0.0
+        "HOU": 0.0
       }
     },
     {
@@ -6747,12 +6747,12 @@
         "adds": {
           "11729": 2
         },
-        "consenter_ids": [
-          2
-        ],
         "drops": {
           "2747": 2
         },
+        "consenter_ids": [
+          2
+        ],
         "roster_ids": [
           2
         ],
@@ -6777,10 +6777,10 @@
         "adds": {
           "NYJ": 2
         },
+        "drops": null,
         "consenter_ids": [
           2
         ],
-        "drops": null,
         "roster_ids": [
           2
         ],
@@ -6805,12 +6805,12 @@
         "adds": {
           "CIN": 2
         },
-        "consenter_ids": [
-          2
-        ],
         "drops": {
           "TB": 2
         },
+        "consenter_ids": [
+          2
+        ],
         "roster_ids": [
           2
         ],
@@ -6835,10 +6835,10 @@
         "adds": {
           "12482": 2
         },
+        "drops": null,
         "consenter_ids": [
           2
         ],
-        "drops": null,
         "roster_ids": [
           2
         ],
@@ -6863,12 +6863,12 @@
         "adds": {
           "13303": 3
         },
-        "consenter_ids": [
-          3
-        ],
         "drops": {
           "7042": 3
         },
+        "consenter_ids": [
+          3
+        ],
         "roster_ids": [
           3
         ],
@@ -6893,10 +6893,10 @@
         "adds": {
           "12482": 3
         },
+        "drops": null,
         "consenter_ids": [
           3
         ],
-        "drops": null,
         "roster_ids": [
           3
         ],
@@ -6921,12 +6921,12 @@
         "adds": {
           "LV": 5
         },
-        "consenter_ids": [
-          5
-        ],
         "drops": {
           "CAR": 5
         },
+        "consenter_ids": [
+          5
+        ],
         "roster_ids": [
           5
         ],
@@ -6951,10 +6951,10 @@
         "adds": {
           "12482": 5
         },
+        "drops": null,
         "consenter_ids": [
           5
         ],
-        "drops": null,
         "roster_ids": [
           5
         ],
@@ -6972,12 +6972,12 @@
         "creator": "735298292942041088",
         "transaction_id": "1443500460278308864",
         "adds": null,
-        "consenter_ids": [
-          2
-        ],
         "drops": {
           "8250": 2
         },
+        "consenter_ids": [
+          2
+        ],
         "roster_ids": [
           2
         ],
@@ -7002,12 +7002,12 @@
         "adds": {
           "6650": 4
         },
-        "consenter_ids": [
-          4
-        ],
         "drops": {
           "11306": 4
         },
+        "consenter_ids": [
+          4
+        ],
         "roster_ids": [
           4
         ],
@@ -7027,12 +7027,12 @@
         "adds": {
           "8250": 2
         },
-        "consenter_ids": [
-          2
-        ],
         "drops": {
           "4981": 2
         },
+        "consenter_ids": [
+          2
+        ],
         "roster_ids": [
           2
         ],
@@ -7052,12 +7052,12 @@
         "adds": {
           "11306": 4
         },
-        "consenter_ids": [
-          4
-        ],
         "drops": {
           "8111": 4
         },
+        "consenter_ids": [
+          4
+        ],
         "roster_ids": [
           4
         ],
@@ -7082,12 +7082,12 @@
         "adds": {
           "12472": 9
         },
-        "consenter_ids": [
-          9
-        ],
         "drops": {
           "13338": 9
         },
+        "consenter_ids": [
+          9
+        ],
         "roster_ids": [
           9
         ],
@@ -7107,12 +7107,12 @@
         "adds": {
           "4981": 2
         },
-        "consenter_ids": [
-          2
-        ],
         "drops": {
           "12472": 2
         },
+        "consenter_ids": [
+          2
+        ],
         "roster_ids": [
           2
         ],
@@ -7132,12 +7132,12 @@
         "adds": {
           "11562": 2
         },
-        "consenter_ids": [
-          2
-        ],
         "drops": {
           "8119": 2
         },
+        "consenter_ids": [
+          2
+        ],
         "roster_ids": [
           2
         ],
@@ -7162,10 +7162,10 @@
         "adds": {
           "12482": 9
         },
+        "drops": null,
         "consenter_ids": [
           9
         ],
-        "drops": null,
         "roster_ids": [
           9
         ],
@@ -7185,10 +7185,10 @@
         "adds": {
           "4177": 5
         },
+        "drops": null,
         "consenter_ids": [
           5
         ],
-        "drops": null,
         "roster_ids": [
           5
         ],
@@ -7208,10 +7208,10 @@
         "adds": {
           "13273": 5
         },
+        "drops": null,
         "consenter_ids": [
           5
         ],
-        "drops": null,
         "roster_ids": [
           5
         ],
@@ -7231,12 +7231,12 @@
         "adds": {
           "CAR": 5
         },
-        "consenter_ids": [
-          5
-        ],
         "drops": {
           "NYJ": 5
         },
+        "consenter_ids": [
+          5
+        ],
         "roster_ids": [
           5
         ],
@@ -7256,10 +7256,10 @@
         "adds": {
           "8119": 2
         },
+        "drops": null,
         "consenter_ids": [
           2
         ],
-        "drops": null,
         "roster_ids": [
           2
         ],
@@ -7277,12 +7277,12 @@
         "creator": "735298292942041088",
         "transaction_id": "1442296713795604480",
         "adds": null,
-        "consenter_ids": [
-          2
-        ],
         "drops": {
           "9486": 2
         },
+        "consenter_ids": [
+          2
+        ],
         "roster_ids": [
           2
         ],
@@ -7302,12 +7302,12 @@
         "adds": {
           "6865": 9
         },
-        "consenter_ids": [
-          9
-        ],
         "drops": {
           "8110": 9
         },
+        "consenter_ids": [
+          9
+        ],
         "roster_ids": [
           9
         ],
@@ -7332,10 +7332,10 @@
         "adds": {
           "SF": 2
         },
+        "drops": null,
         "consenter_ids": [
           2
         ],
-        "drops": null,
         "roster_ids": [
           2
         ],
@@ -7360,10 +7360,10 @@
         "adds": {
           "SF": 6
         },
+        "drops": null,
         "consenter_ids": [
           6
         ],
-        "drops": null,
         "roster_ids": [
           6
         ],
@@ -7383,12 +7383,12 @@
         "adds": {
           "NO": 2
         },
-        "consenter_ids": [
-          2
-        ],
         "drops": {
           "LAC": 2
         },
+        "consenter_ids": [
+          2
+        ],
         "roster_ids": [
           2
         ],
@@ -7413,12 +7413,12 @@
         "adds": {
           "1166": 3
         },
-        "consenter_ids": [
-          3
-        ],
         "drops": {
           "8161": 3
         },
+        "consenter_ids": [
+          3
+        ],
         "roster_ids": [
           3
         ],
@@ -7436,12 +7436,12 @@
         "creator": "890612043944792064",
         "transaction_id": "1441508501632319488",
         "adds": null,
-        "consenter_ids": [
-          9
-        ],
         "drops": {
           "1166": 9
         },
+        "consenter_ids": [
+          9
+        ],
         "roster_ids": [
           9
         ],
@@ -7461,10 +7461,10 @@
         "adds": {
           "7002": 3
         },
+        "drops": null,
         "consenter_ids": [
           3
         ],
-        "drops": null,
         "roster_ids": [
           3
         ],
@@ -7473,6 +7473,31 @@
       }
     ],
     "17": [
+      {
+        "status": "complete",
+        "type": "free_agent",
+        "metadata": null,
+        "created": 1798822752735,
+        "settings": null,
+        "leg": 17,
+        "draft_picks": [],
+        "creator": "1126265615670505472",
+        "transaction_id": "1444770976872017920",
+        "adds": {
+          "11237": 5
+        },
+        "drops": {
+          "4177": 5
+        },
+        "consenter_ids": [
+          5
+        ],
+        "roster_ids": [
+          5
+        ],
+        "status_updated": 1798822752735,
+        "waiver_budget": []
+      },
       {
         "status": "complete",
         "type": "waiver",
@@ -7526,6 +7551,36 @@
           2
         ],
         "status_updated": 1798684621528,
+        "waiver_budget": []
+      },
+      {
+        "status": "complete",
+        "type": "waiver",
+        "metadata": {
+          "notes": "Your waiver claim was processed successfully!"
+        },
+        "created": 1798684516243,
+        "settings": {
+          "seq": 0,
+          "waiver_bid": 4
+        },
+        "leg": 17,
+        "draft_picks": [],
+        "creator": "1265708049574670336",
+        "transaction_id": "1444191171000696832",
+        "adds": {
+          "HOU": 8
+        },
+        "drops": {
+          "DET": 8
+        },
+        "consenter_ids": [
+          8
+        ],
+        "roster_ids": [
+          8
+        ],
+        "status_updated": 1798811572410,
         "waiver_budget": []
       },
       {
@@ -7997,7 +8052,7 @@
       "injury_status": null,
       "search_rank": 123,
       "years_exp": 6,
-      "depth_chart_position": null
+      "depth_chart_position": "RWR"
     },
     {
       "player_id": "10219",
@@ -8148,7 +8203,7 @@
       "position": "WR",
       "team": "LV",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "search_rank": 171,
       "years_exp": 4,
       "depth_chart_position": "LWR"
@@ -8742,7 +8797,7 @@
       "position": "TE",
       "team": "LV",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "search_rank": 387,
       "years_exp": 8,
       "depth_chart_position": "TE"
@@ -8918,7 +8973,7 @@
       "position": "TE",
       "team": "CLE",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "search_rank": 417,
       "years_exp": 3,
       "depth_chart_position": "TE"
@@ -9017,7 +9072,7 @@
       "position": "WR",
       "team": "NO",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "search_rank": 452,
       "years_exp": 0,
       "depth_chart_position": "SWR"
@@ -9372,7 +9427,7 @@
       "injury_status": "Questionable",
       "search_rank": 498,
       "years_exp": 3,
-      "depth_chart_position": "SWR"
+      "depth_chart_position": "KR"
     },
     {
       "player_id": "12775",
@@ -10072,7 +10127,7 @@
         "injury_status": null,
         "search_rank": 123,
         "years_exp": 6,
-        "depth_chart_position": null
+        "depth_chart_position": "RWR"
       },
       {
         "player_id": "8676",
@@ -10113,7 +10168,7 @@
         "position": "WR",
         "team": "LV",
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "search_rank": 171,
         "years_exp": 4,
         "depth_chart_position": "LWR"
@@ -10487,7 +10542,7 @@
         "position": "WR",
         "team": "NO",
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "search_rank": 452,
         "years_exp": 0,
         "depth_chart_position": "SWR"
@@ -10797,7 +10852,7 @@
         "position": "TE",
         "team": "LV",
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "search_rank": 387,
         "years_exp": 8,
         "depth_chart_position": "TE"
@@ -10885,7 +10940,7 @@
         "position": "TE",
         "team": "CLE",
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "search_rank": 417,
         "years_exp": 3,
         "depth_chart_position": "TE"
